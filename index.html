@@ -1,0 +1,1084 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolution in Court: Worldwide Database</title>
+<meta name="description" content="Research database of court cases worldwide involving evolution, creationism, intelligent design and evolution education.">
+<!-- Tailwind (optional online asset). The page remains readable offline via the fallback CSS below; all data and JS are inline. -->
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+  if (window.tailwind) {
+    tailwind.config = { theme: { extend: { fontFamily: { serif: ['Georgia','Cambria','"Times New Roman"','serif'] } } } };
+  }
+</script>
+<style>
+  /* Fallback / base styles so the page works without the Tailwind CDN */
+  :root { --ink:#1c1917; --muted:#57534e; --line:#d6d3d1; --bg:#fafaf9; --panel:#ffffff; --accent:#1e3a5f; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.5; }
+  h1,h2,h3 { font-family: Georgia, Cambria, "Times New Roman", serif; }
+  a { color:var(--accent); }
+  table { border-collapse:collapse; width:100%; }
+  th, td { border:1px solid var(--line); padding:6px 8px; vertical-align:top; text-align:left; }
+  th { background:#f5f5f4; }
+  .badge { display:inline-block; padding:2px 6px; border-radius:4px; font-size:11px; font-weight:600; letter-spacing:.02em; white-space:nowrap; border:1px solid transparent; }
+  .w-EVO { background:#e7efe9; color:#1f4d2b; border-color:#b7cdbd; }
+  .w-CRE { background:#f6e8e4; color:#7a2e1d; border-color:#e2bfb4; }
+  .w-MIX { background:#f4efe1; color:#6b5313; border-color:#ddd0a6; }
+  .w-PRO { background:#ebedf2; color:#374151; border-color:#c9ced9; }
+  .w-SET { background:#e8eef5; color:#1e3a5f; border-color:#b9c9dc; }
+  .w-NOF { background:#f1f1f1; color:#444; border-color:#ccc; }
+  .w-NOT { background:#efeaf3; color:#4c2f63; border-color:#cfc2da; }
+  .v-ok { color:#1f4d2b; } .v-part { color:#6b5313; } .v-un { color:#7a2e1d; }
+  th.sortable { cursor:pointer; user-select:none; }
+  th.sortable:hover { background:#e7e5e4; }
+  .clamp { display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+  .full .clamp { -webkit-line-clamp:unset; display:block; }
+  .tab-active { background:var(--accent) !important; color:#fff !important; border-color:var(--accent) !important; }
+  details > summary { cursor:pointer; }
+  .scroll-x { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  .bar { height:10px; background:#e7e5e4; border-radius:2px; overflow:hidden; }
+  .bar > span { display:block; height:100%; }
+  @media print { nav, .no-print { display:none !important; } }
+</style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+<header class="border-b border-stone-300 bg-white">
+  <div class="max-w-7xl mx-auto px-4 py-6">
+    <p class="text-xs uppercase tracking-widest text-stone-500">Legal-historical research database · compiled 11 November 2026</p>
+    <h1 class="text-2xl md:text-4xl font-serif font-bold mt-1">Evolution, Creationism &amp; Intelligent Design in the Courts</h1>
+    <p class="text-stone-600 mt-2 max-w-3xl">A worldwide record of judicial proceedings concerning biological evolution, creationism, intelligent design, and the teaching of evolution, kept separate from political controversies that never produced a court judgment.</p>
+  </div>
+  <nav class="no-print border-t border-stone-200 bg-stone-100">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+      <a href="#summary" class="hover:underline">Summary</a>
+      <a href="#stats" class="hover:underline">Statistics</a>
+      <a href="#database" class="hover:underline">Case database</a>
+      <a href="#categories" class="hover:underline">Categories A–F</a>
+      <a href="#countries" class="hover:underline">By country</a>
+      <a href="#timeline" class="hover:underline">Timeline</a>
+      <a href="#nonjudicial" class="hover:underline">Non-judicial controversies</a>
+      <a href="#international" class="hover:underline">International courts</a>
+      <a href="#method" class="hover:underline">Methodology</a>
+      <a href="#verify" class="hover:underline">Needs verification</a>
+      <a href="#biblio" class="hover:underline">Bibliography</a>
+    </div>
+  </nav>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 py-8 space-y-14">
+
+<!-- 1. EXECUTIVE SUMMARY -->
+<section id="summary">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">1. Executive summary</h2>
+  <div class="grid md:grid-cols-3 gap-6 mt-4">
+    <div class="md:col-span-2 space-y-3 text-stone-800">
+      <p>This database records <strong id="sum-total">—</strong> unique judicial disputes in <strong id="sum-countries">—</strong> countries. Appeals and related proceedings are folded into the dispute they belong to rather than counted again. Of these, <strong id="sum-direct">—</strong> are <em>direct evolution-education cases</em>: disputes over what public or state schools teach, or may teach, about evolution and creation. The other <strong id="sum-broader">—</strong> are <em>broader creationism-related litigation</em>, such as museum exhibits, university admissions and accreditation, defamation and website blocking, tax incentives, and teacher-employment disputes.</p>
+      <p><strong>Main finding.</strong> The litigation is overwhelmingly American. The United States has a written constitution with an Establishment Clause, federal courts that will hear taxpayer, parent and teacher claims, and a well-organised creationist movement. Together these produced a long line of cases. After <em>Scopes</em> (1925–27), where the Tennessee Supreme Court upheld the anti-evolution statute, every direct US dispute that reached a merits judgment went against the side seeking to restrict evolution or bring in creationism or intelligent design. That includes <em>Epperson</em> (1968), <em>McLean</em> (1982), <em>Edwards</em> (1987) and <em>Kitzmiller</em> (2005).</p>
+      <p><strong>Outside the US</strong>, verified judicial proceedings are rare. The confirmed ones are: a German administrative-court refusal to exempt a child from schooling over objections that included evolution teaching (Göttingen, 2009); a Russian district-court rejection of a schoolgirl's suit against Darwinism in textbooks (St Petersburg, 2007); the Supreme Court of India's dismissal of a petition attacking Darwin's theory (2023); the Australian "Noah's Ark" case, which was a consumer-law and copyright dispute about a creationist lecturer and <em>not</em> about school curricula (1997); and a Turkish court order blocking Richard Dawkins's website on a creationist's complaint (2008). Major episodes such as <strong>Turkey's 2017 removal of evolution</strong> from the national curriculum, Italy's 2004 Moratti programmes and Serbia's 2004 suspension produced <strong>no court judgment located in this research</strong>. They are recorded as non-judicial controversies.</p>
+      <p><strong>No European Court of Human Rights judgment</strong> deciding a dispute about evolution education was found. Related Strasbourg cases about compulsory religious education and home-schooling are listed and explained, but excluded from the counts.</p>
+      <p class="text-sm text-stone-600"><strong>Legal vs scientific questions.</strong> No court in this database "proved" or "disproved" evolution. Courts decided legal questions: constitutionality, standing, employment rights, consumer law and so on. Where judges made findings about whether creation science or intelligent design count as science (<em>McLean</em>, <em>Kitzmiller</em>), these were findings of fact for the purposes of a constitutional test. They are not scientific determinations.</p>
+    </div>
+    <aside class="bg-white border border-stone-300 rounded p-4 text-sm space-y-2">
+      <h3 class="font-serif font-bold text-lg">Reading this database</h3>
+      <p><strong>One row = one dispute.</strong> Trial, appeal, rehearing and certiorari stages appear in the <em>Appeal status</em> field.</p>
+      <p><strong>Year</strong> = year of the last merits or dispositive judgment. Certiorari denials are noted but don't change the year.</p>
+      <p><strong>Winner</strong> uses the seven standard classifications. Each case carries a written rationale (expand the row).</p>
+      <p><strong>Verification</strong>: <span class="v-ok font-semibold">Verified</span> = official citation or judgment located; <span class="v-part font-semibold">Partially verified</span> = established from reliable secondary reporting, judgment text not read; <span class="v-un font-semibold">Unverified</span> = not counted.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 2. STATISTICS -->
+<section id="stats">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">2. Worldwide statistics</h2>
+  <p class="text-sm text-stone-600 mt-2">Counts are worked out live from the database below. Each unique dispute is counted once. Direct and broader litigation are reported separately and never added together within one outcome metric. Non-judicial controversies (category F) and unverified items are excluded.</p>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4" id="stat-tiles"></div>
+  <div class="grid lg:grid-cols-2 gap-6 mt-6">
+    <div class="bg-white border border-stone-300 rounded p-4">
+      <h3 class="font-serif font-bold text-lg">Direct evolution-education cases</h3>
+      <p class="text-xs text-stone-500 mb-3">Disputes over what schools teach, or may teach, about evolution or creation.</p>
+      <div id="stat-direct" class="space-y-2 text-sm"></div>
+    </div>
+    <div class="bg-white border border-stone-300 rounded p-4">
+      <h3 class="font-serif font-bold text-lg">Broader creationism-related litigation</h3>
+      <p class="text-xs text-stone-500 mb-3">Museums, universities, accreditation, defamation, tax incentives, employment and other related disputes.</p>
+      <div id="stat-broader" class="space-y-2 text-sm"></div>
+    </div>
+  </div>
+  <details class="mt-6 bg-white border border-stone-300 rounded p-4 text-sm">
+    <summary class="font-semibold">Classification definitions</summary>
+    <dl class="mt-3 grid md:grid-cols-2 gap-x-6 gap-y-2">
+      <div><dt><span class="badge w-EVO">EVOLUTION EDUCATION PREVAILED</span></dt><dd class="text-stone-600">The party defending evolution teaching, or opposing creationism or ID instruction, won on the principal legal issue through a merits judgment or a dispositive ruling on legal sufficiency.</dd></div>
+      <div><dt><span class="badge w-CRE">CREATIONISM PREVAILED</span></dt><dd class="text-stone-600">The party seeking to restrict evolution teaching or advance creationism or ID won on the principal legal issue.</dd></div>
+      <div><dt><span class="badge w-MIX">MIXED OUTCOME</span></dt><dd class="text-stone-600">Each side obtained part of what it sought on the principal issues.</dd></div>
+      <div><dt><span class="badge w-PRO">PROCEDURAL DISMISSAL</span></dt><dd class="text-stone-600">Ended on standing, maintainability, jurisdiction or immunity, with no ruling on the merits of the evolution or creation question.</dd></div>
+      <div><dt><span class="badge w-SET">SETTLEMENT</span></dt><dd class="text-stone-600">Resolved by agreement without a final merits judgment.</dd></div>
+      <div><dt><span class="badge w-NOF">NO FINAL JUDGMENT</span></dt><dd class="text-stone-600">Pending, abandoned, or outcome unknown.</dd></div>
+      <div><dt><span class="badge w-NOT">NOT DIRECTLY ABOUT EVOLUTION EDUCATION</span></dt><dd class="text-stone-600">Related to evolution or creationism, but the legal holding concerned something else, such as consumer law, defamation, employment insubordination, tax incentives or general curricular exposure.</dd></div>
+    </dl>
+  </details>
+</section>
+
+<!-- 3. MAIN DATABASE -->
+<section id="database">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">3. Main worldwide case database</h2>
+  <div class="no-print bg-white border border-stone-300 rounded p-4 mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+    <label class="block lg:col-span-2">Search (any field)
+      <input id="f-q" type="search" placeholder="e.g. disclaimer, Establishment Clause, Kitzmiller…" class="mt-1 w-full border border-stone-300 rounded px-2 py-1.5">
+    </label>
+    <label class="block">Country
+      <select id="f-country" class="mt-1 w-full border border-stone-300 rounded px-2 py-1.5"><option value="">All countries</option></select>
+    </label>
+    <label class="block">Court level
+      <select id="f-level" class="mt-1 w-full border border-stone-300 rounded px-2 py-1.5"><option value="">All levels</option></select>
+    </label>
+    <label class="block">Outcome
+      <select id="f-winner" class="mt-1 w-full border border-stone-300 rounded px-2 py-1.5"><option value="">All outcomes</option></select>
+    </label>
+    <label class="block">Scope
+      <select id="f-scope" class="mt-1 w-full border border-stone-300 rounded px-2 py-1.5">
+        <option value="">Direct + broader</option><option value="direct">Direct evolution-education</option><option value="broader">Broader creationism-related</option>
+      </select>
+    </label>
+    <div class="grid grid-cols-2 gap-2">
+      <label class="block">Year from<select id="f-y1" class="mt-1 w-full border border-stone-300 rounded px-2 py-1.5"></select></label>
+      <label class="block">Year to<select id="f-y2" class="mt-1 w-full border border-stone-300 rounded px-2 py-1.5"></select></label>
+    </div>
+    <div class="flex items-end gap-2">
+      <button id="f-reset" class="border border-stone-400 rounded px-3 py-1.5 hover:bg-stone-100">Reset</button>
+      <button id="f-full" class="border border-stone-400 rounded px-3 py-1.5 hover:bg-stone-100">Show full text</button>
+    </div>
+  </div>
+  <p class="text-sm text-stone-600 mt-3"><span id="db-count">—</span> · Click a column header to sort. Click <strong>▸</strong> to expand the full case file.</p>
+  <div class="scroll-x mt-2 bg-white border border-stone-300 rounded" id="db-wrap">
+    <table class="text-xs min-w-[1800px]" id="db-table">
+      <thead class="bg-stone-100 sticky top-0">
+        <tr id="db-head"></tr>
+      </thead>
+      <tbody id="db-body"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 7. CATEGORIES -->
+<section id="categories">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">4. Separate categories (A–F)</h2>
+  <p class="text-sm text-stone-600 mt-2">A case can belong to more than one of categories A–E, so the category tables overlap and are <strong>not</strong> used for the headline statistics, which use the direct/broader split instead. Category F holds non-judicial events only.</p>
+  <div class="no-print flex flex-wrap gap-2 mt-4" id="cat-tabs"></div>
+  <p class="text-sm text-stone-700 mt-3" id="cat-desc"></p>
+  <div class="scroll-x mt-2 bg-white border border-stone-300 rounded">
+    <table class="text-sm" id="cat-table"></table>
+  </div>
+</section>
+
+<!-- 4. COUNTRY BREAKDOWN -->
+<section id="countries">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">5. Country-by-country breakdown</h2>
+  <p class="text-sm text-stone-600 mt-2">Every country named in the research brief is listed, including those where no verified court case was found. A country with zero cases means none was <em>located</em> in this research. That is not proof that none exists.</p>
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4" id="country-grid"></div>
+</section>
+
+<!-- 5. TIMELINE -->
+<section id="timeline">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">6. Chronological timeline</h2>
+  <div class="no-print flex flex-wrap gap-4 text-sm mt-3">
+    <label><input type="checkbox" id="tl-cases" checked> Court judgments</label>
+    <label><input type="checkbox" id="tl-nj" checked> Non-judicial events</label>
+  </div>
+  <ol class="mt-4 border-l-2 border-stone-300 ml-2 space-y-3" id="tl-list"></ol>
+</section>
+
+<!-- NON-JUDICIAL -->
+<section id="nonjudicial">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">7. Non-judicial controversies (Category F)</h2>
+  <p class="text-sm text-stone-600 mt-2">These are political, ministerial, legislative, administrative or advocacy events. <strong>None of them produced a completed court judgment that this research could locate.</strong> They are excluded from all case statistics. A threatened lawsuit, a union protest, a demand letter or a ministerial announcement is not a judgment.</p>
+  <div class="scroll-x mt-4 bg-white border border-stone-300 rounded">
+    <table class="text-sm min-w-[900px]" id="nj-table"></table>
+  </div>
+</section>
+
+<!-- INTERNATIONAL -->
+<section id="international">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">8. International and regional courts (Category E)</h2>
+  <div class="bg-white border border-stone-300 rounded p-4 mt-4 text-sm space-y-3">
+    <p><strong>Result: no verified international or regional court judgment deciding a dispute about evolution education or creationism was located.</strong> HUDOC-indexed case law of the European Court of Human Rights on education and religion is plentiful, but the cases found concern compulsory religious instruction, sex education or home-schooling, not evolution. They are listed below so that readers do not confuse them with evolution cases. They are excluded from all counts.</p>
+    <p>The best-known international act on the subject is the Council of Europe Parliamentary Assembly's <strong>Resolution 1580 (2007), "The dangers of creationism in education"</strong>. It is a political resolution of a parliamentary body, not a judgment, and appears under non-judicial controversies.</p>
+  </div>
+  <div class="scroll-x mt-4 bg-white border border-stone-300 rounded">
+    <table class="text-sm min-w-[800px]" id="intl-table"></table>
+  </div>
+</section>
+
+<!-- METHODOLOGY -->
+<section id="method">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">9. Research methodology and limitations</h2>
+  <div class="grid md:grid-cols-2 gap-6 mt-4 text-sm text-stone-800">
+    <div class="space-y-3">
+      <h3 class="font-serif font-bold text-lg">Method</h3>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>Seed list and discovery.</strong> I started from the cases named in the brief and the established US case canon (the official reporter citations of federal and state decisions), then searched for further cases and for non-US proceedings.</li>
+        <li><strong>Local-language searches</strong> were run in Turkish (Danıştay / Eğitim-İş / Eğitim-Sen and the 2017 curriculum), German (Verwaltungsgericht / Evolutionslehre / Schulpflicht), Russian (Шрайбер / дарвинизм / городской суд), Italian (Moratti / TAR / evoluzione) and Portuguese (criacionismo / lei municipal / ADI / Tribunal de Justiça), plus English searches on Australia, the UK, Canada, India and the ECtHR.</li>
+        <li><strong>Source hierarchy.</strong> Official judgment repositories came first (Federal Court of Australia judgments portal, govinfo.gov / US federal court opinions, official reporters via CourtListener citation lookup). Then legal databases and law reviews, then scientific organisations (NCSE), then reputable newspapers. Advocacy sources on both sides (creationist ministries, secularist groups) were used only for facts they report, never for their characterisations.</li>
+        <li><strong>Classification</strong> asks who won the principal <em>legal</em> question and what the judgment legally accomplished. It does not follow how favourably a judge spoke about evolution.</li>
+        <li><strong>Unique-dispute counting.</strong> Appeals, certified questions, rehearings, companion state and federal suits over the same act, and certiorari denials are folded into one dispute. For example, <em>Keith</em> and <em>Aguillard v. Treen</em> sit within <em>Edwards v. Aguillard</em>, and <em>Steele v. Waters</em> within <em>Daniel v. Waters</em>.</li>
+      </ul>
+    </div>
+    <div class="space-y-3">
+      <h3 class="font-serif font-bold text-lg">Limitations (disclosed)</h3>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>Not every judgment text was re-read in this compilation.</strong> For US reported decisions, holdings are drawn from the published opinions as reported in the established legal record and cross-checked against secondary sources. Entries marked <em>Partially verified</em> rest on secondary reporting only.</li>
+        <li><strong>Databases not directly queried:</strong> HUDOC full-text search, the Turkish Danıştay and Constitutional Court (Anayasa Mahkemesi) decision databases, juris/BVerwG/BVerfG full text, Russian GAS Pravosudie, Brazilian STF/TJ full-text jurisprudence, Indian Kanoon full text, and subscription databases (Westlaw, Lexis, Beck-Online). Cases findable only through those systems may be missing.</li>
+        <li><strong>Countries with no located cases</strong> (UK, Canada, France, Poland, Serbia, Greece, Brazil, South Africa, Pakistan, Indonesia, Japan, Italy, Turkey for curriculum litigation) may still have unreported first-instance, administrative or unpublished proceedings.</li>
+        <li><strong>Unreported US trial-level matters</strong> (state courts, settled cases, school-board administrative appeals) are certainly under-represented.</li>
+        <li><strong>Appeal outcomes</strong> could not be confirmed for some non-US cases (e.g. the Russian appeal and the Turkish website block). These are flagged in the verification list.</li>
+        <li>Hyperlinks to CourtListener use citation-lookup URLs. If the page for a particular citation is unavailable, search the citation shown in the row.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- VERIFICATION -->
+<section id="verify">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">10. Cases and points requiring further verification</h2>
+  <div class="grid md:grid-cols-2 gap-6 mt-4 text-sm">
+    <div class="bg-white border border-stone-300 rounded p-4">
+      <h3 class="font-serif font-bold text-lg">Included, but with open points</h3>
+      <ul class="list-disc pl-5 mt-2 space-y-1" id="verify-included"></ul>
+    </div>
+    <div class="bg-white border border-stone-300 rounded p-4">
+      <h3 class="font-serif font-bold text-lg">Leads <em>not</em> included (unverified — not counted)</h3>
+      <ul class="list-disc pl-5 mt-2 space-y-2">
+        <li><strong>Moeller v. Schrenko</strong>, 251 Ga. App. 151 (Ga. Ct. App. ~2001). Appears in a reporter listing. It is reportedly about a challenge to a state-approved textbook, but neither the subject (evolution or otherwise) nor the holding could be confirmed. <span class="v-un font-semibold">Unverified.</span></li>
+        <li><strong>West Virginia anti-evolution lawsuit (NCSE report, "Antievolution lawsuit dismissed in West Virginia")</strong>. Found only by headline. Parties, court, date and grounds not confirmed. <span class="v-un font-semibold">Unverified.</span></li>
+        <li><strong>Turkey, 2017 curriculum.</strong> No Danıştay (Council of State) annulment action specifically targeting removal of the evolution unit was located, despite Turkish-language searches. If a union or party filed one, its docket number and outcome need confirming from Danıştay records. <span class="v-un font-semibold">No case located.</span></li>
+        <li><strong>Brazil.</strong> No court decision on a municipal or state law mandating creationism was located. Courts have struck down or suspended related municipal laws (Bible reading or Bible as teaching material, "Escola sem Partido", gender-content bans), but these are not evolution cases. <span class="v-un font-semibold">No case located.</span></li>
+        <li><strong>Italy, 2004 Moratti programmes.</strong> TAR (regional administrative court) actions against the Moratti reform concerned the reform generally. None tied specifically to the omission of evolution was located. <span class="v-un font-semibold">No case located.</span></li>
+        <li><strong>Mahmoud v. Taylor (US Supreme Court, 2025)</strong> concerns parental opt-outs from LGBTQ-themed storybook instruction, <em>not</em> evolution. Commentators (NCSE, NYU Law Review Online 2026) have discussed whether it could encourage evolution opt-out claims. No such evolution opt-out judgment was located. Not counted.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BIBLIOGRAPHY -->
+<section id="biblio">
+  <h2 class="text-2xl font-serif font-bold border-b border-stone-300 pb-2">11. Bibliography and source links</h2>
+  <div class="grid md:grid-cols-2 gap-6 mt-4 text-sm">
+    <div class="bg-white border border-stone-300 rounded p-4">
+      <h3 class="font-serif font-bold text-lg">General references</h3>
+      <ul class="list-disc pl-5 mt-2 space-y-1">
+        <li><a href="https://ncse.ngo/ten-major-court-cases-about-evolution-and-creationism" target="_blank" rel="noopener">National Center for Science Education, "Ten Major Court Cases about Evolution and Creationism"</a></li>
+        <li><a href="https://ncse.ngo/creationism-russian-educational-landscape" target="_blank" rel="noopener">NCSE Reports, "Creationism in the Russian educational landscape"</a></li>
+        <li>Edward J. Larson, <em>Trial and Error: The American Controversy over Creation and Evolution</em> (Oxford University Press, 3rd ed. 2003).</li>
+        <li>Edward J. Larson, <em>Summer for the Gods: The Scopes Trial and America's Continuing Debate over Science and Religion</em> (Basic Books, 1997).</li>
+        <li>Eugenie C. Scott, <em>Evolution vs. Creationism: An Introduction</em> (Univ. of California Press, 2nd ed. 2009).</li>
+        <li>Ronald L. Numbers, <em>The Creationists: From Scientific Creationism to Intelligent Design</em> (Harvard University Press, expanded ed. 2006).</li>
+        <li>Stefaan Blancke, Hans Henrik Hjermitslev &amp; Peter C. Kjærgaard (eds.), <em>Creationism in Europe</em> (Johns Hopkins University Press, 2014).</li>
+        <li><a href="https://pace.coe.int/en/files/17592" target="_blank" rel="noopener">Council of Europe PACE Resolution 1580 (2007), "The dangers of creationism in education"</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Creation_and_evolution_in_public_education" target="_blank" rel="noopener">Overview: "Creation and evolution in public education" (Wikipedia, orientation only)</a></li>
+      </ul>
+    </div>
+    <div class="bg-white border border-stone-300 rounded p-4">
+      <h3 class="font-serif font-bold text-lg">All case-specific sources (auto-compiled)</h3>
+      <ul class="list-disc pl-5 mt-2 space-y-1 max-h-[600px] overflow-y-auto" id="biblio-list"></ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="border-t border-stone-300 bg-white mt-10">
+  <div class="max-w-7xl mx-auto px-4 py-6 text-xs text-stone-500">
+    Research compilation for historical and legal study. Not legal advice. Classifications are the compiler's analytical judgments, explained case by case. Corrections and primary-source improvements are welcome.
+  </div>
+</footer>
+
+<script>
+/* ======================================================================
+   DATA
+   ====================================================================== */
+const cl = (rep, vol, page) => `https://www.courtlistener.com/c/${encodeURIComponent(rep)}/${vol}/${page}/`;
+const wp = (title) => `https://en.wikipedia.org/wiki/${title}`;
+const NCSE10 = ["NCSE — Ten Major Court Cases about Evolution and Creationism", "https://ncse.ngo/ten-major-court-cases-about-evolution-and-creationism"];
+
+const W = {
+  EVO: "EVOLUTION EDUCATION PREVAILED",
+  CRE: "CREATIONISM PREVAILED",
+  MIX: "MIXED OUTCOME",
+  PRO: "PROCEDURAL DISMISSAL",
+  SET: "SETTLEMENT",
+  NOF: "NO FINAL JUDGMENT",
+  NOT: "NOT DIRECTLY ABOUT EVOLUTION EDUCATION"
+};
+
+const CATS = {
+  A: "Direct court cases about teaching evolution in schools",
+  B: "Court cases involving creationism or intelligent design",
+  C: "Cases involving parents or teachers challenging (or defending) evolution education",
+  D: "Cases involving religious freedom and constitutional rights",
+  E: "International and regional court proceedings",
+  F: "Political and educational controversies without a completed court judgment"
+};
+
+const CASES = [
+{ id:"scopes", country:"United States", year:1927, name:"Scopes v. State", cite:"154 Tenn. 105, 289 S.W. 363 (Tenn. 1927)",
+  court:"Supreme Court of Tennessee (appeal from Rhea County Criminal Court, trial July 1925)", level:"Supreme / apex court",
+  subject:"Evolution ban (criminal prosecution under statute)", cats:["A","C","D"], scope:"direct",
+  plaintiff:"State of Tennessee (prosecution)", defendant:"John T. Scopes, high-school teacher, Dayton",
+  question:"Did Scopes violate the Butler Act (1925), which made it unlawful in public schools to teach any theory denying the Biblical account of creation and teaching instead that man descended from a lower order of animals? Was the Act constitutional?",
+  judgment:"A jury convicted Scopes in July 1925 and the trial judge fined him $100. In January 1927 the Tennessee Supreme Court upheld the constitutionality of the Butler Act but reversed the conviction on a technicality: under the Tennessee Constitution, a fine above $50 had to be set by the jury, not the judge. The court recommended a nolle prosequi, so there was no retrial.",
+  winner:W.CRE, why:"On the principal legal question, the validity of a statute banning the teaching of human evolution, the anti-evolution side won: the statute was upheld and stayed enforceable. The reversal of Scopes's conviction was purely procedural (who set the fine) and did not touch the ban.",
+  consequence:"The Butler Act stayed on the books until repealed in 1967. Historians generally associate the period with reduced evolution coverage in US textbooks. The trial became a cultural landmark.",
+  appeal:"Appealed. Statute upheld; conviction reversed on procedural grounds; nolle prosequi entered. No US Supreme Court review was possible after the dismissal.",
+  primary:[["Scopes v. State, 289 S.W. 363 (CourtListener citation lookup)", cl("S.W.",289,363)]],
+  secondary:[["Wikipedia — Scopes trial", wp("Scopes_trial")], NCSE10], verify:"Verified" },
+
+{ id:"epperson", country:"United States", year:1968, name:"Epperson v. Arkansas", cite:"393 U.S. 97 (1968)",
+  court:"Supreme Court of the United States (on appeal from the Arkansas Supreme Court)", level:"Supreme / apex court",
+  subject:"Evolution ban (constitutionality)", cats:["A","C","D"], scope:"direct",
+  plaintiff:"Susan Epperson, biology teacher at Central High School, Little Rock (with parent H. H. Blanchard as intervenor)", defendant:"State of Arkansas",
+  question:"Does Arkansas's 1928 statute, which forbade teachers in state-supported schools and universities to teach that mankind ascended or descended from a lower order of animals, violate the First and Fourteenth Amendments?",
+  judgment:"The Court unanimously struck down the statute (opinion of Fortas, J., with concurrences by Black, Harlan and Stewart, JJ.). A State may not prescribe a curriculum tailored to the principles or prohibitions of a particular religious sect or doctrine. The Arkansas law was enacted to exclude a theory thought to conflict with the Biblical account and so violated the Establishment Clause.",
+  winner:W.EVO, why:"The challenge by the evolution teacher succeeded on the principal legal question. The statutory ban was held unconstitutional.",
+  consequence:"Outright statutory bans on teaching evolution became unenforceable nationwide. Mississippi's ban fell in 1970 (Smith v. State). Anti-evolution strategy shifted toward 'equal time' and 'creation science' laws.",
+  appeal:"Final. The Pulaski County Chancery Court had struck the statute in 1966. The Arkansas Supreme Court reversed in 1967 in a two-sentence opinion. The US Supreme Court reversed again in 1968.",
+  primary:[["Epperson v. Arkansas, 393 U.S. 97 — Justia", "https://supreme.justia.com/cases/federal/us/393/97/"], ["CourtListener citation lookup", cl("U.S.",393,97)]],
+  secondary:[["Wikipedia — Epperson v. Arkansas", wp("Epperson_v._Arkansas")], NCSE10], verify:"Verified" },
+
+{ id:"smith-ms", country:"United States", year:1970, name:"Smith v. State", cite:"242 So.2d 692 (Miss. 1970)",
+  court:"Supreme Court of Mississippi", level:"Supreme / apex court",
+  subject:"Evolution ban (constitutionality)", cats:["A","C","D"], scope:"direct",
+  plaintiff:"Mrs. Arthur G. Smith (parent), seeking a declaratory judgment", defendant:"State of Mississippi",
+  question:"Is Mississippi's 1926 statute prohibiting the teaching of evolution in public schools constitutional in light of Epperson v. Arkansas?",
+  judgment:"Applying Epperson, the court held the Mississippi anti-evolution statute unconstitutional and void.",
+  winner:W.EVO, why:"The challenge to the evolution ban succeeded on the merits.",
+  consequence:"The last remaining US state statute banning the teaching of evolution was invalidated.",
+  appeal:"Final state supreme court decision.",
+  primary:[["Smith v. State, 242 So.2d 692 (CourtListener citation lookup)", cl("So. 2d",242,692)]],
+  secondary:[["Edward J. Larson, Trial and Error (OUP), ch. on post-Epperson litigation", "https://global.oup.com/academic/product/trial-and-error-9780195154702"]], verify:"Verified" },
+
+{ id:"wright", country:"United States", year:1973, name:"Wright v. Houston Independent School District", cite:"366 F. Supp. 1208 (S.D. Tex. 1972), aff'd 486 F.2d 137 (5th Cir. 1973), cert. denied 417 U.S. 969 (1974)",
+  court:"US Court of Appeals for the Fifth Circuit (affirming S.D. Texas)", level:"Appellate",
+  subject:"Parental/student objection to evolution teaching", cats:["A","C","D"], scope:"direct",
+  plaintiff:"Rita Wright and other students (through parents)", defendant:"Houston Independent School District and Texas education officials",
+  question:"Does teaching evolution, without presenting other theories of origins, violate students' rights under the Free Exercise and Establishment Clauses?",
+  judgment:"The district court dismissed the suit and the Fifth Circuit affirmed. Teaching evolution does not establish a religion. The First Amendment does not entitle students to have the curriculum adjusted to avoid information offensive to their religious beliefs.",
+  winner:W.EVO, why:"The challenge to evolution teaching failed on the legal merits.",
+  consequence:"An early federal precedent that teaching evolution is constitutional and that courts will not censor science curricula to suit particular religious beliefs.",
+  appeal:"Affirmed by the Fifth Circuit (1973). Certiorari denied (1974).",
+  primary:[["Wright v. Houston ISD, 366 F. Supp. 1208", cl("F. Supp.",366,1208)], ["5th Cir., 486 F.2d 137", cl("F.2d",486,137)]],
+  secondary:[["Wikipedia — Creation and evolution in public education (US case list)", wp("Creation_and_evolution_in_public_education_in_the_United_States")]], verify:"Verified" },
+
+{ id:"willoughby", country:"United States", year:1974, name:"Willoughby v. Stever", cite:"No. 1574-72 (D.D.C. May 18, 1973), aff'd 504 F.2d 271 (D.C. Cir. 1974), cert. denied 420 U.S. 927 (1975)",
+  court:"US Court of Appeals for the D.C. Circuit (affirming D.D.C.)", level:"Appellate",
+  subject:"Federal funding of evolution-based curriculum (BSCS textbooks)", cats:["A","D"], scope:"direct",
+  plaintiff:"William Willoughby, religion editor of the Washington Evening Star", defendant:"H. Guyford Stever, Director, National Science Foundation",
+  question:"Did NSF funding of the Biological Sciences Curriculum Study textbooks, which present evolution, establish a religion of 'secular humanism', so that equal funding for creationist views was required?",
+  judgment:"Summary judgment for the NSF, affirmed on appeal. Federal funding of evolution-based science materials does not violate the Establishment Clause.",
+  winner:W.EVO, why:"The challenge to federally funded evolution curriculum materials failed.",
+  consequence:"Confirmed that public funding of mainstream evolutionary biology curricula does not establish religion.",
+  appeal:"Affirmed (D.C. Cir. 1974). Certiorari denied (1975).",
+  primary:[["Willoughby v. Stever, 504 F.2d 271 (CourtListener citation lookup)", cl("F.2d",504,271)]],
+  secondary:[["Wikipedia — Creation and evolution in public education in the US", wp("Creation_and_evolution_in_public_education_in_the_United_States")]], verify:"Verified" },
+
+{ id:"daniel", country:"United States", year:1975, name:"Daniel v. Waters", cite:"515 F.2d 485 (6th Cir. 1975); companion state case Steele v. Waters, 527 S.W.2d 72 (Tenn. 1975)",
+  court:"US Court of Appeals for the Sixth Circuit; Supreme Court of Tennessee (companion case)", level:"Appellate",
+  subject:"Equal-time / Genesis law", cats:["A","B","D"], scope:"direct",
+  plaintiff:"Joseph C. Daniel Jr. and other biology teachers, with the National Association of Biology Teachers", defendant:"Waters, Chairman of the Tennessee State Textbook Commission, and the State of Tennessee",
+  question:"Is Tennessee's 1973 'Genesis Act' constitutional? The Act required biology textbooks to give equal emphasis to the Genesis account, label evolution as 'theory and not fact', and exclude 'occult or satanical' beliefs, while exempting the Bible from the disclaimer requirement.",
+  judgment:"The Sixth Circuit held the statute unconstitutional on its face under the Establishment Clause because it plainly preferred the Biblical account, and directed that its enforcement be enjoined. In Steele v. Waters the Tennessee Supreme Court separately held the Act invalid under the state constitution.",
+  winner:W.EVO, why:"The equal-emphasis law was struck down in both federal and state courts.",
+  consequence:"Tennessee's equal-time statute was voided. It was the first federal appellate ruling against an 'equal time for Genesis' law.",
+  appeal:"Sixth Circuit reversed the district court's abstention and ordered relief. Companion state supreme court ruling was to the same effect.",
+  primary:[["Daniel v. Waters, 515 F.2d 485", cl("F.2d",515,485)], ["Steele v. Waters, 527 S.W.2d 72", cl("S.W.2d",527,72)]],
+  secondary:[["Wikipedia — Daniel v. Waters", wp("Daniel_v._Waters")]], verify:"Verified" },
+
+{ id:"hendren", country:"United States", year:1977, name:"Hendren v. Campbell", cite:"Cause No. S577-0139, Marion County Superior Court No. 5, Indiana (April 14, 1977) — unreported",
+  court:"Marion County Superior Court No. 5, Indiana (state trial court)", level:"Trial / first instance",
+  subject:"Creationist textbook adoption", cats:["A","B","D"], scope:"direct",
+  plaintiff:"Jon Hendren (student) and others", defendant:"Indiana Textbook Commission (Campbell et al.) and school officials",
+  question:"Could Indiana approve and a school use the creationist textbook 'Biology: A Search for Order in Complexity' (Creation Research Society) in public-school biology?",
+  judgment:"The court held that adopting the textbook violated the Establishment Clause (and the Indiana Constitution) because the book presented a sectarian religious viewpoint and was not neutral.",
+  winner:W.EVO, why:"The challenge to state adoption of a creationist biology text succeeded on the merits.",
+  consequence:"The textbook could not be used in Indiana public schools. The case is an early precedent against 'creation science' texts.",
+  appeal:"No appeal located.",
+  primary:[["Unreported; summarised in NCSE case resources", NCSE10[1]]],
+  secondary:[["Wikipedia — Hendren v. Campbell", wp("Hendren_v._Campbell")]], verify:"Partially verified" },
+
+{ id:"crowley", country:"United States", year:1980, name:"Crowley v. Smithsonian Institution", cite:"636 F.2d 738 (D.C. Cir. 1980)",
+  court:"US Court of Appeals for the D.C. Circuit", level:"Appellate",
+  subject:"Evolution in public museum exhibits", cats:["B","D"], scope:"broader",
+  plaintiff:"Dale Crowley Jr. and the National Foundation for Fairness in Education", defendant:"Smithsonian Institution",
+  question:"Did the Smithsonian's evolution exhibits ('Emergence of Man' / 'Dynamics of Evolution') establish a religion of secular humanism, requiring equal federal funding for a creationist exhibit?",
+  judgment:"Dismissal affirmed. The exhibits did not violate the Establishment Clause or the plaintiffs' free-exercise rights, and the government is not required to present a creation account to balance science exhibits.",
+  winner:W.EVO, why:"The creationist challenge to publicly funded evolution exhibits failed. Classed as broader litigation because it concerns a museum, not schools.",
+  consequence:"Federal museums may present evolutionary science without balancing it with creationism.",
+  appeal:"Affirmed on appeal.",
+  primary:[["Crowley v. Smithsonian, 636 F.2d 738", cl("F.2d",636,738)]],
+  secondary:[["Wikipedia — Crowley v. Smithsonian Institution", wp("Crowley_v._Smithsonian_Institution")]], verify:"Verified" },
+
+{ id:"segraves", country:"United States", year:1981, name:"Segraves v. State of California", cite:"No. 278978, Sacramento County Superior Court (1981) — unreported",
+  court:"Superior Court of California, Sacramento County (Judge Irving Perluss)", level:"Trial / first instance",
+  subject:"Parental objection to evolution teaching (free exercise)", cats:["A","B","C","D"], scope:"direct",
+  plaintiff:"Kelly Segraves (Creation-Science Research Center), on behalf of his children", defendant:"State of California / State Board of Education",
+  question:"Did teaching evolution in public-school science classes, without presenting creation, violate his children's free exercise of religion?",
+  judgment:"The court held that the State Science Framework, as written and as qualified by the Board's 1972 'anti-dogmatism' policy, gave sufficient accommodation, and found no free-exercise violation. It ordered the Board to disseminate the anti-dogmatism policy, which says speculative statements about origins should be presented conditionally, not dogmatically.",
+  winner:W.MIX, why:"Segraves lost his principal free-exercise claim, and evolution continued to be taught. However, he obtained an order requiring wider dissemination of the anti-dogmatism policy, and both sides publicly claimed victory. Classified as mixed to avoid overstating either side's success.",
+  consequence:"The California curriculum continued to include evolution. The policy was disseminated and later broadened to cover all science.",
+  appeal:"No appeal located.",
+  primary:[["Unreported; summarised by NCSE", NCSE10[1]]],
+  secondary:[["Wikipedia — Segraves v. California", wp("Segraves_v._California")]], verify:"Partially verified" },
+
+{ id:"mclean", country:"United States", year:1982, name:"McLean v. Arkansas Board of Education", cite:"529 F. Supp. 1255 (E.D. Ark. 1982)",
+  court:"US District Court for the Eastern District of Arkansas (Judge William R. Overton)", level:"Trial / first instance",
+  subject:"Balanced-treatment / creation-science law", cats:["A","B","D"], scope:"direct",
+  plaintiff:"Rev. Bill McLean and other clergy, parents, teachers and organisations (ACLU counsel)", defendant:"Arkansas Board of Education",
+  question:"Does Arkansas Act 590 (1981), the 'Balanced Treatment for Creation-Science and Evolution-Science Act', violate the Establishment Clause?",
+  judgment:"Act 590 held unconstitutional (5 January 1982). The court found the Act had a religious purpose and effect. As a finding of fact for the constitutional analysis, it found that 'creation science' is not science, setting out characteristics of science that it lacked.",
+  winner:W.EVO, why:"The balanced-treatment statute was struck down on the merits. Note: the court's 'not science' finding is a legal finding of fact, not a scientific determination about evolution.",
+  consequence:"Act 590 was permanently enjoined. The opinion became an influential template for later courts, including Kitzmiller.",
+  appeal:"Not appealed by the State.",
+  primary:[["McLean v. Arkansas, 529 F. Supp. 1255", cl("F. Supp.",529,1255)], ["Text on Wikisource", "https://en.wikisource.org/wiki/McLean_v._Arkansas_Board_of_Education"]],
+  secondary:[["Wikipedia — McLean v. Arkansas", wp("McLean_v._Arkansas")], ["NCSE Creation/Evolution Journal — 'Victory in Arkansas'", "https://ncse.ngo/cej/3/1/victory-arkansas"], ["Education Week, Jan. 1982", "https://www.edweek.org/education/creationism-the-judge-decided-the-case-not-the-debate/1982/01"]], verify:"Verified" },
+
+{ id:"edwards", country:"United States", year:1987, name:"Edwards v. Aguillard", cite:"482 U.S. 578 (1987)",
+  court:"Supreme Court of the United States", level:"Supreme / apex court",
+  subject:"Balanced-treatment / creation-science law", cats:["A","B","C","D"], scope:"direct",
+  plaintiff:"Don Aguillard (biology teacher) with parents and religious leaders", defendant:"Edwin Edwards, Governor of Louisiana, and Louisiana education officials",
+  question:"Does Louisiana's 'Balanced Treatment for Creation-Science and Evolution-Science in Public School Instruction' Act (1981), which forbade teaching evolution unless creation science was also taught, violate the Establishment Clause?",
+  judgment:"The Court held 7–2 that the Act violated the Establishment Clause because its primary purpose was to advance a particular religious belief (opinion by Brennan, J.; Scalia, J., joined by Rehnquist, C.J., dissented). The asserted secular purpose of 'academic freedom' was a sham.",
+  winner:W.EVO, why:"The creation-science mandate was struck down by the US Supreme Court on the merits.",
+  consequence:"Ended 'creation science' mandates in US public schools. As documented later in Kitzmiller, it was followed by relabelling of creationist materials as 'intelligent design'.",
+  appeal:"Final. Procedural history folded in: Keith v. La. Dept. of Educ., 553 F. Supp. 295 (M.D. La. 1982), a creationist suit to force implementation, was dismissed. Aguillard v. Treen, 440 So.2d 704 (La. 1983) answered a state-law question. Aguillard v. Treen, 634 F. Supp. 426 (E.D. La. 1985) granted summary judgment, affirmed 765 F.2d 1251 (5th Cir. 1985), with rehearing en banc denied 8–7.",
+  primary:[["Edwards v. Aguillard, 482 U.S. 578 — Justia", "https://supreme.justia.com/cases/federal/us/482/578/"], ["CourtListener citation lookup", cl("U.S.",482,578)]],
+  secondary:[["Wikipedia — Edwards v. Aguillard", wp("Edwards_v._Aguillard")], NCSE10], verify:"Verified" },
+
+{ id:"mozert", country:"United States", year:1987, name:"Mozert v. Hawkins County Board of Education", cite:"827 F.2d 1058 (6th Cir. 1987), cert. denied 484 U.S. 1066 (1988)",
+  court:"US Court of Appeals for the Sixth Circuit", level:"Appellate",
+  subject:"Parental objection to curriculum (evolution among many themes)", cats:["C","D"], scope:"broader",
+  plaintiff:"Bob Mozert and other parents, Hawkins County, Tennessee", defendant:"Hawkins County Board of Education",
+  question:"Did requiring children to use the Holt, Rinehart & Winston basic reading series burden the parents' free exercise of religion? They objected to many themes in it, including evolution, magic, feminism and other religions.",
+  judgment:"The district court (1986) had ruled for the parents. The Sixth Circuit reversed: mere exposure to ideas one finds religiously offensive, without compulsion to affirm or deny belief, does not burden free exercise.",
+  winner:W.NOT, why:"Evolution was one of many objections to a general reading curriculum, so the legal holding concerned exposure to objectionable content generally. Recorded for context; the school board prevailed.",
+  consequence:"A leading precedent against curricular opt-out claims based on 'mere exposure'. It is frequently cited in later evolution-objection cases.",
+  appeal:"Reversed on appeal. Certiorari denied.",
+  primary:[["Mozert v. Hawkins County, 827 F.2d 1058", cl("F.2d",827,1058)]],
+  secondary:[["Wikipedia — Mozert v. Hawkins County Board of Education", wp("Mozert_v._Hawkins_County_Board_of_Education")]], verify:"Verified" },
+
+{ id:"webster", country:"United States", year:1990, name:"Webster v. New Lenox School District No. 122", cite:"917 F.2d 1004 (7th Cir. 1990)",
+  court:"US Court of Appeals for the Seventh Circuit (affirming N.D. Illinois)", level:"Appellate",
+  subject:"Teacher seeking to teach creationism", cats:["A","B","C","D"], scope:"direct",
+  plaintiff:"Ray Webster, junior-high social studies teacher", defendant:"New Lenox School District No. 122 and its superintendent",
+  question:"Does a teacher have a First Amendment right to teach 'nonevolutionary theories of creation' in class against the school district's directive?",
+  judgment:"Dismissal affirmed. A school district may prohibit a teacher from teaching creation science to avoid Establishment Clause problems, and the teacher's free speech rights do not extend to overriding the curriculum.",
+  winner:W.EVO, why:"The teacher's claim of a right to teach creationism failed on the merits.",
+  consequence:"Confirmed districts' authority to bar creationism instruction by individual teachers.",
+  appeal:"Affirmed on appeal.",
+  primary:[["Webster v. New Lenox, 917 F.2d 1004", cl("F.2d",917,1004)]],
+  secondary:[["Berkley Center (Georgetown) — Webster v. New Lenox School District", "https://berkleycenter.georgetown.edu/cases/webster-v-new-lenox-school-district"], NCSE10], verify:"Verified" },
+
+{ id:"peloza", country:"United States", year:1994, name:"Peloza v. Capistrano Unified School District", cite:"37 F.3d 517 (9th Cir. 1994), cert. denied 515 U.S. 1173 (1995)",
+  court:"US Court of Appeals for the Ninth Circuit (affirming C.D. California)", level:"Appellate",
+  subject:"Teacher objecting to teaching evolution", cats:["A","C","D"], scope:"direct",
+  plaintiff:"John E. Peloza, high-school biology teacher", defendant:"Capistrano Unified School District and officials",
+  question:"Does requiring a biology teacher to teach evolution establish a religion of 'evolutionism' or 'secular humanism'? Does the district's instruction not to discuss religion with students during instructional time violate his free speech rights?",
+  judgment:"Dismissal of the claims affirmed. Evolution is not a religion, so requiring it to be taught does not violate the Establishment Clause. The district's interest in avoiding an Establishment Clause violation justified restricting his religious discussion with students during class time.",
+  winner:W.EVO, why:"The teacher's challenge to the requirement to teach evolution failed on the merits.",
+  consequence:"A Ninth Circuit precedent that 'evolutionism' is not a religion for First Amendment purposes.",
+  appeal:"Affirmed (opinion amended). Certiorari denied 1995.",
+  primary:[["Peloza v. Capistrano USD, 37 F.3d 517", cl("F.3d",37,517)]],
+  secondary:[["Wikipedia — Peloza v. Capistrano Unified School District", wp("Peloza_v._Capistrano_Unified_School_District")], NCSE10], verify:"Verified" },
+
+{ id:"freiler", country:"United States", year:1999, name:"Freiler v. Tangipahoa Parish Board of Education", cite:"975 F. Supp. 819 (E.D. La. 1997), aff'd 185 F.3d 337 (5th Cir. 1999), reh'g en banc denied 201 F.3d 602 (5th Cir. 2000), cert. denied 530 U.S. 1251 (2000)",
+  court:"US Court of Appeals for the Fifth Circuit (affirming E.D. Louisiana)", level:"Appellate",
+  subject:"Evolution disclaimer", cats:["A","B","D"], scope:"direct",
+  plaintiff:"Herb Freiler and other parents", defendant:"Tangipahoa Parish Board of Education, Louisiana",
+  question:"Does a mandatory disclaimer read before evolution lessons violate the Establishment Clause? The disclaimer stated the lesson was 'not intended to influence or dissuade the Biblical version of Creation or any other concept' and noted students' right to form their own opinion.",
+  judgment:"The disclaimer was held unconstitutional. The district court found no secular purpose. The Fifth Circuit affirmed on the ground that the disclaimer, taken as a whole, had the primary effect of protecting and maintaining a particular religious viewpoint.",
+  winner:W.EVO, why:"The disclaimer policy was struck down on the merits.",
+  consequence:"School-board disclaimers singling out evolution in favour of the Biblical account were held impermissible in the Fifth Circuit.",
+  appeal:"Affirmed. Rehearing en banc denied. Certiorari denied 2000, with three Justices (Scalia, Rehnquist, Thomas) dissenting from the denial.",
+  primary:[["Freiler, 185 F.3d 337 (5th Cir.)", cl("F.3d",185,337)], ["Freiler, 975 F. Supp. 819 (E.D. La.)", cl("F. Supp.",975,819)]],
+  secondary:[["Wikipedia — Freiler v. Tangipahoa Parish Board of Education", wp("Freiler_v._Tangipahoa_Parish_Board_of_Education")], NCSE10], verify:"Verified" },
+
+{ id:"levake", country:"United States", year:2001, name:"LeVake v. Independent School District No. 656", cite:"625 N.W.2d 502 (Minn. Ct. App. 2001), review denied (Minn. 2001), cert. denied 534 U.S. 1081 (2002)",
+  court:"Minnesota Court of Appeals (affirming Rice County District Court, 2000)", level:"Appellate",
+  subject:"Teacher seeking to teach 'evidence against' evolution", cats:["A","C","D"], scope:"direct",
+  plaintiff:"Rodney LeVake, high-school biology teacher, Faribault", defendant:"Independent School District No. 656 (Faribault)",
+  question:"Did reassigning a biology teacher who said he would teach 'evidence both for and against' evolution, contrary to the prescribed curriculum, violate his free speech, free exercise or due-process rights?",
+  judgment:"Summary judgment for the school district affirmed. A teacher's free speech rights do not override the prescribed curriculum, and his reassignment did not violate his religious rights.",
+  winner:W.EVO, why:"The teacher's claim to depart from the evolution curriculum failed on the merits.",
+  consequence:"Confirmed districts' authority to require teachers to teach evolution as set out in the curriculum.",
+  appeal:"Affirmed. Review denied by the Minnesota Supreme Court. Certiorari denied 2002.",
+  primary:[["LeVake, 625 N.W.2d 502", cl("N.W.2d",625,502)]],
+  secondary:[["Education Week (Jan. 2002) — High Court Declines to Hear Case on Teaching of Evolution", "https://www.edweek.org/policy-politics/high-court-declines-to-hear-case-on-teaching-of-evolution/2002/01"], NCSE10], verify:"Verified" },
+
+{ id:"selman", country:"United States", year:2006, name:"Selman v. Cobb County School District", cite:"390 F. Supp. 2d 1286 (N.D. Ga. 2005), vacated and remanded 449 F.3d 1320 (11th Cir. 2006); settled Dec. 2006",
+  court:"US Court of Appeals for the Eleventh Circuit (vacating N.D. Georgia); settled on remand", level:"Appellate",
+  subject:"Evolution disclaimer sticker in textbooks", cats:["A","B","D"], scope:"direct",
+  plaintiff:"Jeffrey Selman and other parents (ACLU of Georgia)", defendant:"Cobb County School District and Board of Education, Georgia",
+  question:"Did a 2002 textbook sticker stating 'Evolution is a theory, not a fact, regarding the origin of living things. This material should be approached with an open mind…' violate the Establishment Clause?",
+  judgment:"The district court (January 2005) held the sticker unconstitutional under the effect prong of the Lemon/endorsement test and ordered removal. The Eleventh Circuit (May 2006) vacated and remanded because the evidentiary record was incomplete, without deciding the constitutional question. Before a retrial, the parties settled in December 2006.",
+  winner:W.SET, why:"The final disposition was a settlement, not a merits judgment. The plaintiffs obtained their goal by agreement: the stickers stayed off, and the board agreed not to use similar disclaimers or undermine evolution instruction. The district-court merits ruling was vacated and has no precedential force.",
+  consequence:"The stickers were permanently removed. Under the settlement the district agreed not to restrict or disclaim evolution teaching and paid part of the plaintiffs' legal fees.",
+  appeal:"Trial judgment vacated on appeal and remanded. Settled before retrial.",
+  primary:[["Selman, 390 F. Supp. 2d 1286 (N.D. Ga.)", cl("F. Supp. 2d",390,1286)], ["Selman, 449 F.3d 1320 (11th Cir.)", cl("F.3d",449,1320)]],
+  secondary:[["Wikipedia — Selman v. Cobb County School District", wp("Selman_v._Cobb_County_School_District")], ["ACLU press release — Parents Challenge Evolution Disclaimer In Georgia Textbooks", "https://www.aclu.org/press-releases/parents-challenge-evolution-disclaimer-georgia-textbooks"]], verify:"Verified" },
+
+{ id:"kitzmiller", country:"United States", year:2005, name:"Kitzmiller v. Dover Area School District", cite:"400 F. Supp. 2d 707 (M.D. Pa. 2005)",
+  court:"US District Court for the Middle District of Pennsylvania (Judge John E. Jones III)", level:"Trial / first instance",
+  subject:"Intelligent design in science education", cats:["A","B","C","D"], scope:"direct",
+  plaintiff:"Tammy Kitzmiller and ten other parents (ACLU, Americans United, Pepper Hamilton LLP)", defendant:"Dover Area School District and Board of Directors",
+  question:"Did the board's October 2004 policy violate the Establishment Clause? It required ninth-grade biology students to hear a statement that Darwin's theory has 'gaps', that intelligent design is an alternative explanation, and that the book 'Of Pandas and People' was available.",
+  judgment:"Policy held unconstitutional (20 December 2005) under both the endorsement test and Lemon. The court found that ID is a religious proposition that cannot be uncoupled from its creationist antecedents. As findings of fact, it found ID is not science and that board members' asserted secular purposes were a pretext. The policy was permanently enjoined.",
+  winner:W.EVO, why:"The ID policy was struck down on the merits. As in McLean, the 'not science' finding is a legal finding of fact for the constitutional test, not a scientific proof.",
+  consequence:"The newly elected board did not appeal. The district paid about $1 million in plaintiffs' fees and costs. The case strongly discouraged ID policies in US public schools.",
+  appeal:"Not appealed. Voters replaced the board in November 2005 and the new board rescinded the policy.",
+  primary:[["Kitzmiller, 400 F. Supp. 2d 707 (CourtListener citation lookup)", cl("F. Supp. 2d",400,707)]],
+  secondary:[["Wikipedia — Kitzmiller v. Dover Area School District", wp("Kitzmiller_v._Dover_Area_School_District")], ["ACLU — decision in 'Intelligent Design' case", "https://www.aclu.org/press-releases/aclu-applauds-decision-intelligent-design-case?tab=all"], NCSE10], verify:"Verified" },
+
+{ id:"hurst", country:"United States", year:2006, name:"Hurst v. Newman (El Tejon Unified School District)", cite:"No. 1:06-cv-00036 (E.D. Cal., filed Jan. 10, 2006; settled Jan. 2006)",
+  court:"US District Court for the Eastern District of California", level:"Trial / first instance",
+  subject:"Intelligent design / creationism elective course", cats:["A","B","C","D"], scope:"direct",
+  plaintiff:"Eleven parents (Americans United for Separation of Church and State)", defendant:"El Tejon Unified School District (Frazier Park, CA), superintendent and board",
+  question:"Did a 'Philosophy of Design' elective presenting intelligent design and young-earth creationism (with videos from creationist organisations) violate the Establishment Clause?",
+  judgment:"No judgment. Within about a week of filing, the district agreed to cancel the course and not to offer any course promoting creationism or intelligent design in the future.",
+  winner:W.SET, why:"Resolved by settlement before any merits ruling. The plaintiffs achieved cancellation of the course.",
+  consequence:"The course was cancelled.",
+  appeal:"None. Settled.",
+  primary:[["Docket not located online; settlement reported by NCSE and press", "https://ncse.ngo/"]],
+  secondary:[["Wikipedia — Intelligent design in politics (Hurst v. Newman)", wp("Intelligent_design_in_politics")]], verify:"Partially verified" },
+
+{ id:"caldwell", country:"United States", year:2008, name:"Caldwell v. Caldwell", cite:"545 F.3d 1126 (9th Cir. 2008), cert. denied (2009)",
+  court:"US Court of Appeals for the Ninth Circuit (affirming N.D. California)", level:"Appellate",
+  subject:"Evolution education website (UC Berkeley 'Understanding Evolution')", cats:["B","C","D"], scope:"broader",
+  plaintiff:"Jeanne Caldwell (parent; associated with Quality Science Education for All)", defendant:"Roy Caldwell (director, UC Museum of Paleontology), the Regents and others",
+  question:"Did a federally funded teachers' website stating that many religious groups accept evolution as compatible with faith amount to government endorsement of a religious position?",
+  judgment:"Dismissal for lack of standing affirmed. The plaintiff's interest was too generalised. The court did not reach the Establishment Clause merits.",
+  winner:W.PRO, why:"Ended on standing without a merits decision.",
+  consequence:"The website remained unchanged.",
+  appeal:"Affirmed on standing. Certiorari denied.",
+  primary:[["Caldwell v. Caldwell, 545 F.3d 1126", cl("F.3d",545,1126)]],
+  secondary:[["Wikipedia — Caldwell v. Caldwell", wp("Caldwell_v._Caldwell")]], verify:"Verified" },
+
+{ id:"acsi", country:"United States", year:2010, name:"Association of Christian Schools International v. Stearns", cite:"678 F. Supp. 2d 980 (C.D. Cal. 2008), aff'd 362 F. App'x 640 (9th Cir. 2010), cert. denied (2010)",
+  court:"US Court of Appeals for the Ninth Circuit (affirming C.D. California)", level:"Appellate",
+  subject:"University admission credit for creationist biology courses", cats:["B","D"], scope:"broader",
+  plaintiff:"Association of Christian Schools International, Calvary Chapel Christian School and students", defendant:"University of California officials (Stearns et al.)",
+  question:"Did the University of California violate free speech, free exercise or equal protection by refusing to certify high-school courses built on certain Christian textbooks for admission credit? The textbooks included biology texts from Bob Jones University Press and A Beka that present creationism.",
+  judgment:"Summary judgment for UC, affirmed. UC's course-review policy was constitutional on its face and as applied. UC could reasonably conclude that the rejected biology texts did not adequately teach the scientific content and skills required.",
+  winner:W.EVO, why:"The challenge seeking academic credit for creationist biology courses failed on the merits. Classed as broader litigation because it concerns university admissions rather than public-school curricula.",
+  consequence:"UC remained free to decline 'a–g' credit for creationist-based science courses.",
+  appeal:"Affirmed. Certiorari denied.",
+  primary:[["ACSI v. Stearns, 678 F. Supp. 2d 980", cl("F. Supp. 2d",678,980)]],
+  secondary:[["Wikipedia — Association of Christian Schools International v. Stearns", wp("Association_of_Christian_Schools_International_v._Stearns")]], verify:"Verified" },
+
+{ id:"cf", country:"United States", year:2011, name:"C.F. v. Capistrano Unified School District", cite:"615 F. Supp. 2d 1137 (C.D. Cal. 2009), rev'd 654 F.3d 975 (9th Cir. 2011)",
+  court:"US Court of Appeals for the Ninth Circuit (reversing C.D. California)", level:"Appellate",
+  subject:"Teacher's classroom statement disparaging creationism", cats:["A","B","C","D"], scope:"direct",
+  plaintiff:"C.F. (Chad Farnan), high-school student, through parents", defendant:"James Corbett (AP European history teacher) and Capistrano USD",
+  question:"Did a public-school teacher violate the Establishment Clause by calling creationism 'religious, superstitious nonsense' in class?",
+  judgment:"The district court (2009) held that this statement violated the Establishment Clause (other challenged statements did not). The Ninth Circuit (2011) reversed on the ground that the teacher was entitled to qualified immunity because the law was not clearly established. It expressly declined to decide whether the statement was unconstitutional.",
+  winner:W.PRO, why:"The final disposition rested on qualified immunity, with no binding ruling on whether the statement violated the Constitution. The trial-court merits ruling was reversed.",
+  consequence:"No binding precedent on teacher statements about creationism. The teacher kept his post.",
+  appeal:"Reversed on appeal (qualified immunity).",
+  primary:[["C.F. v. Capistrano, 654 F.3d 975 (9th Cir.)", cl("F.3d",654,975)], ["615 F. Supp. 2d 1137 (C.D. Cal.)", cl("F. Supp. 2d",615,1137)]],
+  secondary:[["Wikipedia — C. F. v. Capistrano Unified School District", wp("C._F._v._Capistrano_Unified_School_District")]], verify:"Verified" },
+
+{ id:"freshwater", country:"United States", year:2013, name:"Freshwater v. Mount Vernon City School District Board of Education", cite:"137 Ohio St.3d 469, 2013-Ohio-5000",
+  court:"Supreme Court of Ohio (affirming Fifth District Court of Appeals and Knox County Common Pleas)", level:"Supreme / apex court",
+  subject:"Termination of teacher (creationism teaching; religious displays)", cats:["B","C","D"], scope:"broader",
+  plaintiff:"John Freshwater, eighth-grade science teacher", defendant:"Mount Vernon City School District Board of Education, Ohio",
+  question:"Was the board justified in terminating Freshwater's contract? The grounds found by the hearing referee included insubordination (keeping religious materials displayed in his classroom contrary to directives) and teaching creationism and intelligent design.",
+  judgment:"Termination affirmed (4–3) solely on the insubordination ground relating to the religious materials. The court expressly declined to decide whether his classroom teaching about creationism violated the Establishment Clause.",
+  winner:W.NOT, why:"The school board prevailed, but the dispositive holding concerned employment insubordination, not the legality of creationism instruction. Classifying this as an evolution-education victory would overstate what the judgment decided.",
+  consequence:"The termination stood. A related federal suit by a student's family (Doe v. Mount Vernon Bd. of Educ., S.D. Ohio) was settled.",
+  appeal:"Affirmed at every level.",
+  primary:[["Freshwater, 137 Ohio St.3d 469", cl("Ohio St. 3d",137,469)]],
+  secondary:[["Wikipedia — John Freshwater", wp("John_Freshwater")]], verify:"Verified" },
+
+{ id:"icr", country:"United States", year:2010, name:"Institute for Creation Research Graduate School v. Paredes", cite:"No. A-09-CA-382-SS (W.D. Tex. June 18, 2010)",
+  court:"US District Court for the Western District of Texas (Judge Sam Sparks)", level:"Trial / first instance",
+  subject:"State accreditation of a creationist science-education degree", cats:["B","D"], scope:"broader",
+  plaintiff:"Institute for Creation Research Graduate School", defendant:"Raymund Paredes, Commissioner, Texas Higher Education Coordinating Board, and board members",
+  question:"Did the Board's 2008 refusal to certify ICR to offer a Master of Science in Science Education violate free speech, free exercise, equal protection or Texas law?",
+  judgment:"Summary judgment for the Board. The denial was rationally related to legitimate state interests in academic standards and did not violate ICR's constitutional rights.",
+  winner:W.EVO, why:"The creationist institution's challenge failed on the merits. Classed as broader litigation because it concerns higher-education accreditation.",
+  consequence:"ICR could not award a Texas-certified M.S. in science education. It later restructured its programmes.",
+  appeal:"No successful appeal located.",
+  primary:[["CourtListener docket search", "https://www.courtlistener.com/?q=%22Institute+for+Creation+Research%22+Paredes"]],
+  secondary:[["Wikipedia — Institute for Creation Research", wp("Institute_for_Creation_Research")]], verify:"Verified" },
+
+{ id:"comer", country:"United States", year:2010, name:"Comer v. Scott", cite:"610 F.3d 929 (5th Cir. 2010)",
+  court:"US Court of Appeals for the Fifth Circuit (affirming W.D. Texas)", level:"Appellate",
+  subject:"State agency 'neutrality' on creationism; employee dismissal", cats:["B","D"], scope:"broader",
+  plaintiff:"Christina Comer, former Director of Science, Texas Education Agency", defendant:"Robert Scott, Commissioner of Education, and the Texas Education Agency",
+  question:"Did the TEA policy requiring staff to remain neutral on curricular subjects before the State Board, applied to creationism versus evolution, violate the Establishment Clause? Comer was forced to resign in 2007 after forwarding a notice of a talk by Barbara Forrest.",
+  judgment:"Summary judgment for the agency, affirmed. The neutrality policy did not have the purpose or primary effect of advancing religion.",
+  winner:W.NOT, why:"The plaintiff, a supporter of evolution education, lost. The holding concerned an agency's employee-neutrality policy, not the content of the curriculum. The court did not endorse creationism, so labelling this a creationist victory would be misleading.",
+  consequence:"The neutrality policy survived. The case drew attention to the Texas State Board of Education's science-standards revision (2008–09).",
+  appeal:"Affirmed.",
+  primary:[["Comer v. Scott, 610 F.3d 929", cl("F.3d",610,929)]],
+  secondary:[["Wikipedia — Texas State Board of Education (science standards controversy)", wp("Texas_State_Board_of_Education")]], verify:"Verified" },
+
+{ id:"cope", country:"United States", year:2016, name:"Citizens for Objective Public Education v. Kansas State Board of Education", cite:"821 F.3d 1215 (10th Cir. 2016)",
+  court:"US Court of Appeals for the Tenth Circuit (affirming D. Kansas)", level:"Appellate",
+  subject:"Challenge to Next Generation Science Standards (evolution)", cats:["A","C","D"], scope:"direct",
+  plaintiff:"Citizens for Objective Public Education (COPE), parents, students and taxpayers", defendant:"Kansas State Board of Education and Kansas State Department of Education",
+  question:"Did Kansas's 2013 adoption of the Next Generation Science Standards and the Framework for K–12 Science Education, including evolution, establish a non-theistic religious worldview (materialism or atheism) in violation of the Establishment Clause?",
+  judgment:"Dismissal for lack of standing affirmed. The plaintiffs did not allege a concrete and particularised injury. The court did not reach the merits.",
+  winner:W.PRO, why:"Dismissed on standing without a merits ruling, although the effect was that the standards remained in force.",
+  consequence:"The Kansas science standards, evolution included, remained in force.",
+  appeal:"Affirmed on standing.",
+  primary:[["COPE v. Kansas, 821 F.3d 1215", cl("F.3d",821,1215)]],
+  secondary:[["Wikipedia — Next Generation Science Standards", wp("Next_Generation_Science_Standards")]], verify:"Verified" },
+
+{ id:"ark", country:"United States", year:2016, name:"Ark Encounter, LLC v. Parkinson", cite:"152 F. Supp. 3d 880 (E.D. Ky. 2016)",
+  court:"US District Court for the Eastern District of Kentucky (Judge Gregory Van Tatenhove)", level:"Trial / first instance",
+  subject:"Tax incentives for a creationist 'Noah's Ark' theme park", cats:["B","D"], scope:"broader",
+  plaintiff:"Ark Encounter, LLC (affiliated with Answers in Genesis), Crosswater Canyon and Answers in Genesis", defendant:"Bob Stewart / Don Parkinson, Secretary of the Kentucky Tourism, Arts and Heritage Cabinet",
+  question:"Could Kentucky exclude the Ark Encounter from a tourism-development sales-tax rebate because of its religious mission and religious hiring preferences?",
+  judgment:"Preliminary injunction granted to Ark Encounter (25 January 2016). The exclusion likely violated the Free Exercise and Free Speech Clauses as religious viewpoint discrimination.",
+  winner:W.NOT, why:"The creationist organisation prevailed, but on tax-incentive eligibility and religious discrimination. The case did not concern evolution education. It is included because of its creationist subject matter and to distinguish it from the Australian 'Noah's Ark' case.",
+  consequence:"The incentive became available. The State's appeal was dropped after a change of state administration.",
+  appeal:"Appeal withdrawn.",
+  primary:[["Ark Encounter v. Parkinson, 152 F. Supp. 3d 880", cl("F. Supp. 3d",152,880)]],
+  secondary:[["Wikipedia — Ark Encounter", wp("Ark_Encounter")]], verify:"Verified" },
+
+{ id:"reinoehl", country:"United States", year:2024, name:"Reinoehl v. Penn-Harris-Madison School Corporation", cite:"No. 1:23-cv-00889-SEB (S.D. Ind. Aug. 30, 2024)",
+  court:"US District Court for the Southern District of Indiana (Judge Sarah Evans Barker)", level:"Trial / first instance",
+  subject:"Parental challenge to teaching evolution ('state-sponsored atheism')", cats:["A","C","D"], scope:"direct",
+  plaintiff:"Jennifer and Jason Reinoehl (parents)", defendant:"Penn-Harris-Madison School Corporation and Indiana state education officials",
+  question:"Does Indiana's requirement to teach evolution in public high schools violate the Establishment Clause as state promotion of atheism? Should evolution teaching and related books be barred statewide?",
+  judgment:"Federal Establishment Clause claims dismissed with prejudice for failure to state a claim: similarities alleged between evolution and atheism do not make teaching evolution unconstitutional (citing McLean and Edwards). The Indiana constitutional claim was dismissed without prejudice. One plaintiff's prospective-relief claims were dismissed for lack of jurisdiction.",
+  winner:W.EVO, why:"Dismissal with prejudice for failure to state a claim is a ruling on legal sufficiency, holding that the theory itself fails. The jurisdictional dismissal of part of the claims does not change that.",
+  consequence:"Evolution remains in Indiana's required science curriculum.",
+  appeal:"No appeal confirmed in this research (verify on PACER / Seventh Circuit docket).",
+  primary:[["Opinion — govinfo.gov (USCOURTS-insd-1_23-cv-00889)", "https://govinfo.gov/content/pkg/USCOURTS-insd-1_23-cv-00889/pdf/USCOURTS-insd-1_23-cv-00889-0.pdf"], ["Justia docket document", "https://docs.justia.com/cases/federal/district-courts/indiana/insdce/1:2023cv00889/207616/55"]],
+  secondary:[["NCSE — Teaching evolution is still constitutional in Indiana", "https://ncse.ngo/teaching-evolution-still-constitutional-indiana"], ["Religion Clause blog, 3 Sept 2024", "https://religionclause.blogspot.com/2024/09/teaching-of-evolution-does-not-violate.html"], ["Deseret News, 4 Sept 2024", "https://www.deseret.com/faith/2024/09/04/teaching-evolution-in-schools-lawsuit/"]], verify:"Verified" },
+
+{ id:"moore", country:"United States", year:1973, name:"Moore v. Gaston County Board of Education", cite:"357 F. Supp. 1037 (W.D.N.C. 1973)",
+  court:"US District Court for the Western District of North Carolina", level:"Trial / first instance",
+  subject:"Teacher dismissed for statements supporting evolution", cats:["A","C","D"], scope:"direct",
+  plaintiff:"George Moore, student teacher", defendant:"Gaston County Board of Education",
+  question:"Did dismissing a student teacher, after he answered pupils' questions by saying he did not accept a literal reading of the Bible and supported Darwin's theory of evolution, violate his First Amendment rights?",
+  judgment:"The court held that the dismissal violated his First Amendment rights. His answers to students' direct questions were protected expression.",
+  winner:W.EVO, why:"The teacher who expressed support for evolution won on the principal legal question.",
+  consequence:"An early recognition of protection for teachers answering student questions about evolution.",
+  appeal:"No appeal located.",
+  primary:[["Moore v. Gaston County, 357 F. Supp. 1037", cl("F. Supp.",357,1037)]],
+  secondary:[["Law-review excerpt reprinted by Science and Culture Today (Discovery Institute — advocacy publisher; used for facts only)", "https://scienceandculture.com/2009/11/moore_v_gaston_county_board_of/"]], verify:"Partially verified" },
+
+{ id:"dale", country:"United States", year:1982, name:"Dale v. Board of Education, Lemmon Independent School District 52-2", cite:"316 N.W.2d 108 (S.D. 1982)",
+  court:"Supreme Court of South Dakota (affirming circuit court)", level:"Supreme / apex court",
+  subject:"Non-renewal of teacher emphasising creationism", cats:["A","B","C"], scope:"direct",
+  plaintiff:"Lloyd Dale, biology teacher (17 years' service)", defendant:"Board of Education, Lemmon Independent School District, South Dakota",
+  question:"Was the board entitled not to renew a biology teacher who, contrary to board guidelines, emphasised creationism at the expense of the prescribed biology curriculum?",
+  judgment:"Non-renewal affirmed. The board could set curriculum guidelines (including limits on creationism discussion and required coverage of core biology) and assess the teacher's compliance with them.",
+  winner:W.EVO, why:"The school board's authority to keep a creationism-emphasising teacher to the prescribed biology curriculum was upheld on the merits.",
+  consequence:"The teacher's contract was not renewed.",
+  appeal:"Affirmed by the state supreme court.",
+  primary:[["Dale v. Board of Education, 316 N.W.2d 108 (Leagle)", "https://www.leagle.com/decision/1982424316nw2d1081423"], ["CourtListener citation lookup", cl("N.W.2d",316,108)]],
+  secondary:[["Studicata case summary", "https://www.studicata.com/summaries/supreme-court-of-south-dakota/dale-v-board-of-education-etc-1982-5dkcte"]], verify:"Partially verified" },
+
+/* ---------------- NON-US ---------------- */
+{ id:"plimer", country:"Australia", year:1997, name:"Plimer v Roberts; Fasold v Roberts (the 'Noah's Ark case')", cite:"Fasold v Roberts (1997) 145 ALR 548 (Sackville J, 2 June 1997); orders [1997] FCA 933 (11 Sept 1997); Full Court appeal Plimer v Roberts [1997] FCA 1361 (5 Dec 1997)",
+  court:"Federal Court of Australia (Sackville J); Full Court on appeal (Davies, Branson and Lindgren JJ)", level:"Appellate",
+  subject:"Consumer-protection and copyright claims against a creationist lecturer (not school curricula)", cats:["B"], scope:"broader",
+  plaintiff:"Professor Ian Plimer (geologist) and David Fasold (US marine salvage expert, formerly an ark proponent)", defendant:"Dr Allen Roberts (creationist lecturer) and associated parties",
+  question:"Were Roberts's paid public lectures claiming that Noah's Ark had been found near Mount Ararat (the Durupınar site, Turkey) misleading or deceptive conduct 'in trade or commerce' under s 52 of the Trade Practices Act 1974 (Cth) and state Fair Trading Acts? Separately (Fasold), did Roberts infringe Fasold's copyright?",
+  judgment:"The Trade Practices claims failed. Although the judge found that some of Roberts's representations were false, the lectures were not conduct 'in trade or commerce'. Of the misleading-statement allegations considered, only a small number were upheld, and no damages or injunction would have been granted on them. Fasold succeeded on a minor copyright claim and received modest damages. The Full Court dismissed Plimer's appeal, agreeing that the lectures were not trade or commerce.",
+  winner:W.NOT, why:"The case concerned consumer law and copyright, not schools or curricula. The creationist defendant prevailed on the principal (Trade Practices) claim. The court did not rule on the truth of creationism or evolution.",
+  consequence:"It established that religious and creationist lecturing of this kind is not 'trade or commerce' for consumer-law purposes. Plimer was left with a heavy costs burden, as widely reported.",
+  appeal:"Appeal to the Full Federal Court dismissed (Dec 1997).",
+  primary:[["Federal Court of Australia — [1997] FCA 933 (orders and reasons, 11 Sept 1997)", "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/1997/1997fca0933"], ["Federal Court of Australia — [1997] FCA 1361 (Full Court appeal)", "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/1997/1997fca1361"]],
+  secondary:[["Times Higher Education — 'Noah's Ark case leaves professor high and dry'", "https://timeshighereducation.com/node/12540"], ["Irish Times — 'Victory claims in legal crusade'", "https://www.irishtimes.com/news/victory-claims-in-legal-crusade-1.78468"], ["Creation Ministries International — response (partisan; facts only)", "https://creation.com/plimer-verdict-our-response"]], verify:"Verified" },
+
+{ id:"dawkins-tr", country:"Turkey", year:2008, name:"Adnan Oktar (Harun Yahya) complaint — access ban on richarddawkins.net", cite:"Şişli 2nd Criminal Court of Peace (Şişli 2. Sulh Ceza Mahkemesi), Istanbul, order of ~3 September 2008",
+  court:"Şişli 2nd Criminal Court of Peace, Istanbul (first-instance magistrate court)", level:"Trial / first instance",
+  subject:"Internet access ban sought by creationist author (defamation / personality rights)", cats:["B"], scope:"broader",
+  plaintiff:"Adnan Oktar (pen name Harun Yahya), creationist author", defendant:"richarddawkins.net (Richard Dawkins Foundation website); access implemented by Türk Telekom",
+  question:"Did content on Richard Dawkins's website, including comments about Oktar's 'Atlas of Creation', violate Oktar's personal rights, and should access be blocked in Turkey?",
+  judgment:"The court ordered access to richarddawkins.net blocked in Turkey on the ground that Oktar's personality rights were violated. Türk Telekom implemented the order.",
+  winner:W.NOT, why:"The creationist complainant prevailed, but on defamation and personality rights through an access-blocking order. It is not an evolution-education case. Reported separately, it was said that a Turkish court had earlier rejected Oktar's attempt to have 'The God Delusion' banned.",
+  consequence:"The site was inaccessible in Turkey for a period. The case became an example in debates on Turkish internet censorship.",
+  appeal:"Later lifting or appeal not confirmed in this research.",
+  primary:[["Order text not located online. Reported by bianet (Istanbul)", "https://bianet.org/haber/evolutionist-dawkins-internet-site-banned-in-turkey-109778"]],
+  secondary:[["The Register, 22 Sept 2008", "https://www.theregister.com/2008/09/22/turkey_bans_dawkins_website/"], ["Global Voices Advox — Three Easy Steps to Block Sites in Turkey", "https://advox.globalvoices.org/2008/09/25/three-easy-steps-to-block-sites-in-turkey/"]], verify:"Partially verified" },
+
+{ id:"goettingen", country:"Germany", year:2009, name:"VG Göttingen, Urteil vom 10. Juni 2009 — 4 A 113/07", cite:"Verwaltungsgericht Göttingen, 4 A 113/07 (10 June 2009)",
+  court:"Verwaltungsgericht (Administrative Court) Göttingen, Lower Saxony", level:"Trial / first instance",
+  subject:"Parental religious objection (including to evolution teaching): exemption from compulsory schooling", cats:["A","C","D"], scope:"direct",
+  plaintiff:"Parents (names not published)", defendant:"Competent school authority, Lower Saxony (as reported)",
+  question:"Must a child be exempted from compulsory school attendance because the parents' religious convictions conflict with school instruction, including the theory of evolution, sex education and practices they regarded as esoteric?",
+  judgment:"Action dismissed. Religious reservations are not a ground for exemption from compulsory schooling. Merely acquiring knowledge about the theory of evolution does not impair freedom of religion. The State's educational mandate (Art. 7 GG) weighs against parental rights here, and parental custody gives no right to 'withdraw' a child from society. The court also noted that, because of the State's duty of neutrality, other ideas about the origin of life are discussed alongside evolution.",
+  winner:W.EVO, why:"The parents' attempt to remove their child from schooling, based partly on objection to evolution teaching, failed on the merits. The court held that evolution instruction does not infringe religious freedom.",
+  consequence:"Compulsory school attendance, including biology instruction on evolution, remained enforceable against the family.",
+  appeal:"Appeal status not determined.",
+  primary:[["Full text not read. Summary at rechtslupe.de", "https://www.rechtslupe.de/verwaltungsrecht/religioese-vorbehalte-bei-der-schulpflicht-310183"]],
+  secondary:[["Wikipedia (de/en) — Schulpflicht", wp("Schulpflicht")]], verify:"Partially verified" },
+
+{ id:"schreiber", country:"Russia", year:2007, name:"Shraiber (Schreiber) v. Ministry of Education and Science of the Russian Federation and St Petersburg Committee on Education", cite:"Oktyabrsky District Court of St Petersburg (Октябрьский районный суд Санкт-Петербурга), decision of 21 February 2007",
+  court:"Oktyabrsky District Court, St Petersburg (first instance)", level:"Trial / first instance",
+  subject:"Student/parent objection to exclusive teaching of Darwinism in textbooks", cats:["A","C","D"], scope:"direct",
+  plaintiff:"Maria Shraiber (aged 15–16) and her father Kirill Shraiber (lawyer: Konstantin Romanov)", defendant:"Ministry of Education and Science of the Russian Federation; St Petersburg Committee on Education",
+  question:"Did the 'non-alternative' teaching of Darwin's theory in the school biology textbook violate the student's rights? Were the defendants required to provide alternatives and issue a written apology?",
+  judgment:"Claim dismissed in full, including the demand for a written apology. The court found that the plaintiffs had not proved any violation of Maria Shraiber's rights.",
+  winner:W.EVO, why:"The challenge to evolution teaching failed on the merits at first instance.",
+  consequence:"No change to the curriculum. The case was widely reported as Russia's 'Scopes trial'.",
+  appeal:"The plaintiffs announced an appeal to the St Petersburg City Court. The appeal outcome was not located.",
+  primary:[["Fontanka.ru report of the decision (court record not located)", "https://www.fontanka.ru/2007/02/21/66732502/"], ["Gazeta.ru, 21 Feb 2007", "https://www.gazeta.ru/2007/02/21/oa_232250.shtml"]],
+  secondary:[["NCSE Reports — Creationism in the Russian educational landscape", "https://ncse.ngo/creationism-russian-educational-landscape"], ["Radio Svoboda", "https://www.svoboda.org/a/379778.html"], ["Panda's Thumb — 'Russian Scopes Trial over'", "https://pandasthumb.org/archives/2007/02/russian-scopes-1.html"]], verify:"Verified" },
+
+{ id:"india-sc", country:"India", year:2023, name:"Raj Kumar v. Union of India (writ petition challenging Darwin's and Einstein's theories)", cite:"Writ Petition under Article 32, Supreme Court of India, order of 13 October 2023 (formal case title as reported; verify)",
+  court:"Supreme Court of India (Bench: Sanjay Kishan Kaul and Sudhanshu Dhulia, JJ.)", level:"Supreme / apex court",
+  subject:"Petition that evolution (and E = mc²) be declared wrong and not taught", cats:["A","D"], scope:"direct",
+  plaintiff:"Raj Kumar (petitioner in person)", defendant:"Union of India (as reported)",
+  question:"Can the Supreme Court, under Article 32 (enforcement of fundamental rights), entertain a petition contending that Darwin's theory of evolution and Einstein's mass–energy equation are incorrect and should not be taught?",
+  judgment:"Petition dismissed as not maintainable. A writ petition under Article 32 cannot be used to challenge scientific theories; no fundamental right was in issue. The bench remarked that the petitioner could develop his own theory and that the court 'cannot compel anyone to unlearn'.",
+  winner:W.PRO, why:"Dismissed as not maintainable, with no adjudication of curricular content. In practice evolution teaching was unaffected.",
+  consequence:"None to the curriculum. Separately, NCERT's 2023 removal of evolution content from Class 9–10 textbooks was an administrative decision, not a court ruling (see non-judicial controversies).",
+  appeal:"None (apex court).",
+  primary:[["LiveLaw — Supreme Court Dismisses PIL Challenging Darwinian Theory Of Evolution", "https://www.livelaw.in/top-stories/supreme-court-dismisses-pil-challenging-darwinian-theory-of-evolution-240054"]],
+  secondary:[["Bar & Bench", "https://barandbench.com/news/supreme-court-junks-pil-challenging-theory-of-evolution-einsteins-emc-equation"], ["Business Standard", "https://business-standard.com/amp/india-news/re-educate-yourself-sc-rejects-pil-challenging-darwin-einstein-theories-123101300606_1.html"], ["India Legal", "https://indialegallive.com/constitutional-law-news/supreme-court-news/supreme-court-darwin-theory-of-evolution-einstein-equation/"]], verify:"Verified" }
+];
+
+/* Non-judicial controversies (Category F) */
+const NONJUD = [
+  { year:1985, country:"Turkey", event:"Under Education Minister Vehbi Dinçerler, creationist material was introduced into Turkish school biology textbooks alongside evolution.", why:"Ministerial and curricular action; no court judgment located.", src:["Blancke, Hjermitslev & Kjærgaard (eds.), Creationism in Europe (JHU Press, 2014), Turkey chapter", ""] },
+  { year:1999, country:"United States", event:"The Kansas State Board of Education removed most evolution content from the state science standards (restored 2001; reintroduced critical language 2005, reversed 2007).", why:"Administrative standards decisions; no litigation over the 1999/2005 standards. COPE (2016) concerned the 2013 standards.", src:["Wikipedia — Kansas evolution hearings", wp("Kansas_evolution_hearings")] },
+  { year:2002, country:"United Kingdom", event:"Controversy over creationist-influenced science teaching at Emmanuel College, Gateshead (Vardy Foundation). From 2012 the Department for Education's free-school and academy funding agreements barred teaching creationism as evidence-based theory, extended in 2014.", why:"Parliamentary, Ofsted and policy events; no court judgment on creationism located. Judicial reviews involving free schools concerned other issues.", src:["Humanists UK briefing on creationist free schools", "https://humanists.uk/wp-content/uploads/bha-briefing-creationist-groups-approved-to-run-free-schools.pdf"] },
+  { year:2002, country:"United States", event:"Arkansas school districts removed evolution disclaimers from science textbooks after ACLU of Arkansas intervention.", why:"Resolved by demand and negotiation, not litigation.", src:["ACLU press release", "https://www.aclu.org/press-releases/aclu-arkansas-action-results-removal-evolution-disclaimers-science-textbooks"] },
+  { year:2004, country:"Italy", event:"Minister Letizia Moratti's new middle-school programmes (Legislative Decree of 19 Feb 2004) omitted evolution. After protests, a commission chaired by Rita Levi-Montalcini unanimously concluded that science cannot be taught without evolution, and the ministry undertook to revise the national guidelines.", why:"Ministerial decision reversed politically. Union TAR appeals concerned the reform in general; none specific to evolution located.", src:["Tecnica della Scuola — 'Darwin torna a scuola'", "https://www.tecnicadellascuola.it/darwin-torna-a-scuola"] },
+  { year:2004, country:"Serbia", event:"Education Minister Ljiljana Čolić ordered the suspension of evolution teaching in primary schools (demanding it be taught alongside creationism). The order was reversed within days after public protest and she resigned.", why:"Ministerial order and reversal; no court involvement.", src:["Wikipedia — Ljiljana Čolić", wp("Ljiljana_%C4%8Coli%C4%87")] },
+  { year:2004, country:"Brazil", event:"Rio de Janeiro state government (Governor Rosinha Garotinho) supported teaching creationism in confessional religious-education classes in state schools.", why:"Executive policy statement; no court decision on creationism located. STF ADI 4439 (2017) on confessional religious education is not about evolution.", src:["Wikipedia — Creationism by country (Brazil)", wp("Creationism_by_country")] },
+  { year:2005, country:"Netherlands", event:"Education Minister Maria van der Hoeven proposed a debate on intelligent design in schools. The proposal was dropped after criticism.", why:"Political proposal only.", src:["Wikipedia — Intelligent design in politics", wp("Intelligent_design_in_politics")] },
+  { year:2005, country:"Australia", event:"Federal Education Minister Brendan Nelson said schools could teach intelligent design. Scientific bodies objected, and no curriculum mandate followed.", why:"Ministerial remarks only. (Unrelated to the 1997 'Noah's Ark' court case.)", src:["Wikipedia — Intelligent design in politics", wp("Intelligent_design_in_politics")] },
+  { year:2006, country:"Poland", event:"Deputy Education Minister Mirosław Orzechowski (League of Polish Families) publicly called evolution 'a lie'. No curriculum change was enacted.", why:"Political statements only.", src:["Wikipedia — Creationism by country (Poland)", wp("Creationism_by_country")] },
+  { year:2006, country:"Kenya", event:"Evangelical leaders campaigned against the National Museums of Kenya's prominent display of hominin fossils.", why:"Advocacy campaign; no court case.", src:["Wikipedia — Creationism by country (Kenya)", wp("Creationism_by_country")] },
+  { year:2007, country:"France / Europe", event:"Harun Yahya's 'Atlas of Creation' was mailed unsolicited to schools in France and other European countries, and the French education ministry advised against its use.", why:"Administrative response; no court action located.", src:["Wikipedia — Atlas of Creation", wp("Atlas_of_Creation")] },
+  { year:2007, country:"Council of Europe", event:"PACE adopted Resolution 1580 (2007), 'The dangers of creationism in education', urging member states to oppose teaching creationism as science.", why:"Political resolution of a parliamentary assembly; not a judgment.", src:["PACE Resolution 1580 (2007)", "https://pace.coe.int/en/files/17592"] },
+  { year:2007, country:"Germany", event:"Hesse culture minister Karin Wolff suggested biology lessons could address the Biblical creation account. The suggestion was widely criticised.", why:"Political remarks; no court case.", src:["Wikipedia — Creationism by country (Germany)", wp("Creationism_by_country")] },
+  { year:2008, country:"United States", event:"Louisiana Science Education Act (2008) and later Tennessee HB 368 (2012) permit teachers to present 'strengths and weaknesses' of evolution.", why:"Legislation; no court challenge has produced a judgment on either act.", src:["Wikipedia — Louisiana Science Education Act", wp("Louisiana_Science_Education_Act")] },
+  { year:2009, country:"Turkey", event:"TÜBİTAK's magazine Bilim ve Teknik pulled a planned Darwin bicentenary cover story. The editor was removed.", why:"Administrative decision; no court judgment located.", src:["Wikipedia — Creationism by country (Turkey)", wp("Creationism_by_country")] },
+  { year:2009, country:"Canada", event:"Federal Science Minister Gary Goodyear declined to say whether he accepted evolution, prompting controversy. No Canadian court case on creationism or evolution in curricula was located.", why:"Political controversy only.", src:["McGill OSS — Does creationism have a place in classrooms?", "https://www.mcgill.ca/oss/article/critical-thinking-general-science/does-creationism-have-place-classrooms"] },
+  { year:2010, country:"Israel", event:"The Education Ministry's chief scientist Gavriel Avital questioned evolution in textbooks and was dismissed later that year.", why:"Administrative and personnel matter.", src:["Wikipedia — Creationism by country (Israel)", wp("Creationism_by_country")] },
+  { year:2012, country:"South Korea", event:"After a petition from the Society for Textbook Revise, the education ministry signalled that publishers might remove some evolution examples (Archaeopteryx, horse evolution). Scientists objected and the examples were largely retained.", why:"Administrative and publisher process; no court case.", src:["Wikipedia — Creationism by country (South Korea)", wp("Creationism_by_country")] },
+  { year:2017, country:"Turkey", event:"The Ministry of National Education removed the 'Origin of Life and Evolution' unit from the Grade 12 biology programme (draft January 2017; final programme announced 18 July 2017; applied from 2017–18). Board of Education chair Alpaslan Durmuş called the topic controversial and beyond students' comprehension. Unions (Eğitim-Sen, Eğitim-İş) and scientists protested.", why:"Curriculum decision. Turkish-language searches found union criticism and press statements, but no completed Danıştay or Constitutional Court judgment on the evolution removal. Turkish court cases on compulsory religious-education courses are a separate matter.", src:["MEB — Minister Yılmaz announces the new curriculum (18 July 2017)", "https://www.meb.gov.tr/bakan-yilmaz-yeni-mufredati-acikladi/haber/14112/tr"] },
+  { year:2018, country:"India", event:"Minister of State for Human Resource Development Satyapal Singh said Darwin's theory was 'scientifically wrong' and should be changed in curricula. Thousands of scientists objected and no curriculum change followed from the remarks.", why:"Political statement only.", src:["Wikipedia — Creationism by country (India)", wp("Creationism_by_country")] },
+  { year:2023, country:"India", event:"NCERT's 'rationalisation' removed the evolution chapter from Class 9–10 science textbooks. More than 1,800 scientists and educators signed an open letter of protest.", why:"Administrative textbook decision; no court ruling on it located. (The 2023 Supreme Court petition attacking Darwin's theory is a separate, unrelated proceeding: see the database.)", src:["Wikipedia — Creationism by country (India)", wp("Creationism_by_country")] },
+  { year:2026, country:"United States", event:"A Colorado public charter school halted creationism instruction in science after a Freedom From Religion Foundation demand letter.", why:"Demand letter; no lawsuit filed or judgment issued.", src:["FFRF", "https://ffrf.org/?p=88637"] }
+];
+
+/* International / regional — related but excluded */
+const INTL = [
+  { name:"Hasan and Eylem Zengin v. Turkey", ref:"ECtHR, no. 1448/04, judgment 9 Oct 2007", issue:"Compulsory 'religious culture and ethics' course (Alevi family).", why:"About religious instruction, not evolution. Explicitly distinguished from Turkish evolution-curriculum events." },
+  { name:"Mansur Yalçın and Others v. Turkey", ref:"ECtHR, no. 21163/11, judgment 16 Sept 2014", issue:"Compulsory religious-culture classes.", why:"Not about evolution." },
+  { name:"Folgerø and Others v. Norway", ref:"ECtHR (Grand Chamber), no. 15472/02, judgment 29 June 2007", issue:"Compulsory 'Christianity, religion and philosophy' subject and partial exemptions.", why:"Religious-education content; not evolution." },
+  { name:"Konrad v. Germany", ref:"ECtHR, no. 35504/03, decision (inadmissible) 11 Sept 2006", issue:"Home-schooling ban challenged by Christian parents objecting mainly to sex education and mythical figures in fairy tales.", why:"Evolution was not shown to be among the issues decided; inadmissible." },
+  { name:"Dojan and Others v. Germany", ref:"ECtHR, nos. 319/08 et al., decision (inadmissible) 13 Sept 2011", issue:"Baptist parents objecting to sex-education classes and a school theatre project.", why:"Not about evolution." },
+  { name:"Wunderlich v. Germany", ref:"ECtHR, no. 18925/15, judgment 10 Jan 2019", issue:"Removal of custody to enforce school attendance of home-schooled children.", why:"Not about evolution." }
+];
+
+/* Countries named in the brief, plus those found */
+const COVERAGE = {
+  "United States":"Extensive litigation from 1925 to 2024. Unreported state-court and settled matters are under-represented.",
+  "Turkey":"One verified court order (2008 access ban sought by a creationist author). No court judgment located on the 2017 removal of evolution from the curriculum.",
+  "Germany":"One administrative-court judgment (VG Göttingen 2009) located from a secondary summary. Federal Constitutional Court home-schooling cases do not turn on evolution.",
+  "Australia":"The 'Noah's Ark case' (1997) was a consumer-law and copyright dispute about a creationist lecturer, not about schools. No curriculum litigation located.",
+  "Italy":"No case located. The 2004 Moratti episode was resolved politically.",
+  "United Kingdom":"No case located. Creationism restrictions come from funding agreements and policy.",
+  "Canada":"No case located. Quebec religious-culture cases (e.g. Loyola, S.L. v. Commission scolaire des Chênes) are not about evolution.",
+  "France":"No case located.",
+  "Russia":"One district-court judgment (Shraiber, 2007). Appeal outcome not located.",
+  "Poland":"No case located.",
+  "Serbia":"No case located. The 2004 suspension was reversed politically.",
+  "Greece":"No case or significant controversy located.",
+  "Brazil":"No case located. Related municipal-law decisions concern Bible reading, 'Escola sem Partido' and gender content.",
+  "South Africa":"No case located.",
+  "India":"One Supreme Court dismissal (2023). The NCERT changes are administrative.",
+  "Pakistan":"No case located.",
+  "Indonesia":"No case located.",
+  "Japan":"No case or significant controversy located."
+};
+
+/* ======================================================================
+   HELPERS
+   ====================================================================== */
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const wKey = (w) => Object.keys(W).find(k => W[k] === w);
+const badge = (w) => `<span class="badge w-${wKey(w)}">${esc(w)}</span>`;
+const vClass = (v) => v === "Verified" ? "v-ok" : v === "Partially verified" ? "v-part" : "v-un";
+const links = (arr) => arr.map(([l,u]) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener" class="underline">${esc(l)}</a>` : esc(l)).join("<br>");
+const VERIFIED = CASES.filter(c => c.verify !== "Unverified");
+
+/* ======================================================================
+   SUMMARY + STATS
+   ====================================================================== */
+function renderStats() {
+  const countries = [...new Set(VERIFIED.map(c => c.country))];
+  const direct = VERIFIED.filter(c => c.scope === "direct");
+  const broader = VERIFIED.filter(c => c.scope === "broader");
+  $("#sum-total").textContent = VERIFIED.length;
+  $("#sum-countries").textContent = countries.length;
+  $("#sum-direct").textContent = direct.length;
+  $("#sum-broader").textContent = broader.length;
+
+  const pending = VERIFIED.filter(c => c.winner === W.NOF).length;
+  const tiles = [
+    ["Verified unique disputes", VERIFIED.length, `${VERIFIED.filter(c=>c.verify==="Verified").length} fully verified · ${VERIFIED.filter(c=>c.verify==="Partially verified").length} partially verified`],
+    ["Countries with verified cases", countries.length, countries.join(", ")],
+    ["Direct evolution-education cases", direct.length, "Schools / curriculum disputes"],
+    ["Pending cases", pending, pending ? "" : "None identified as pending"]
+  ];
+  $("#stat-tiles").innerHTML = tiles.map(([k,v,s]) => `
+    <div class="bg-white border border-stone-300 rounded p-4">
+      <div class="text-xs uppercase tracking-wide text-stone-500">${esc(k)}</div>
+      <div class="text-3xl font-serif font-bold mt-1">${v}</div>
+      <div class="text-xs text-stone-500 mt-1">${esc(s)}</div>
+    </div>`).join("");
+
+  const colors = { EVO:"#3f7a50", CRE:"#a2482f", MIX:"#a8862b", PRO:"#6b7280", SET:"#2f5d8a", NOF:"#9ca3af", NOT:"#7a5a96" };
+  const block = (set) => {
+    const n = set.length;
+    return Object.keys(W).map(k => {
+      const cnt = set.filter(c => c.winner === W[k]).length;
+      const pct = n ? Math.round(cnt / n * 100) : 0;
+      return `<div>
+        <div class="flex justify-between gap-2"><span>${badge(W[k])}</span><span class="font-semibold tabular-nums">${cnt} <span class="text-stone-400 font-normal">(${pct}%)</span></span></div>
+        <div class="bar mt-1"><span style="width:${pct}%;background:${colors[k]}"></span></div>
+      </div>`;
+    }).join("") + `<p class="text-xs text-stone-500 pt-2">Total: ${n} unique disputes.</p>`;
+  };
+  $("#stat-direct").innerHTML = block(direct);
+  $("#stat-broader").innerHTML = block(broader);
+}
+
+/* ======================================================================
+   MAIN TABLE
+   ====================================================================== */
+const COLS = [
+  ["", null], ["Country","country"], ["Year","year"], ["Case name","name"], ["Court","court"], ["Subject","subject"],
+  ["Plaintiff","plaintiff"], ["Defendant","defendant"], ["Legal question","question"], ["Judgment","judgment"],
+  ["Winner","winner"], ["Consequence","consequence"], ["Appeal status","appeal"], ["Primary source",null], ["Secondary sources",null]
+];
+let sortKey = "year", sortDir = 1, fullText = false;
+
+function initFilters() {
+  const opt = (sel, vals) => vals.forEach(v => sel.insertAdjacentHTML("beforeend", `<option value="${esc(v)}">${esc(v)}</option>`));
+  opt($("#f-country"), [...new Set(CASES.map(c => c.country))].sort());
+  opt($("#f-level"), [...new Set(CASES.map(c => c.level))].sort());
+  opt($("#f-winner"), Object.values(W));
+  const years = [...new Set(CASES.map(c => c.year))].sort((a,b)=>a-b);
+  const y1 = $("#f-y1"), y2 = $("#f-y2");
+  years.forEach(y => { y1.insertAdjacentHTML("beforeend", `<option>${y}</option>`); y2.insertAdjacentHTML("beforeend", `<option>${y}</option>`); });
+  y1.value = years[0]; y2.value = years[years.length-1];
+  ["#f-q","#f-country","#f-level","#f-winner","#f-scope","#f-y1","#f-y2"].forEach(s => $(s).addEventListener("input", renderTable));
+  $("#f-reset").addEventListener("click", () => {
+    $("#f-q").value = ""; ["#f-country","#f-level","#f-winner","#f-scope"].forEach(s => $(s).value = "");
+    y1.value = years[0]; y2.value = years[years.length-1]; renderTable();
+  });
+  $("#f-full").addEventListener("click", () => {
+    fullText = !fullText; $("#db-wrap").classList.toggle("full", fullText);
+    $("#f-full").textContent = fullText ? "Compact text" : "Show full text";
+  });
+  $("#db-head").innerHTML = COLS.map(([l,k]) =>
+    `<th class="${k ? "sortable" : ""} px-2 py-2 font-semibold" data-k="${k ?? ""}">${esc(l)}${k ? ' <span class="text-stone-400">↕</span>' : ""}</th>`).join("");
+  document.querySelectorAll("#db-head th.sortable").forEach(th => th.addEventListener("click", () => {
+    const k = th.dataset.k; if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = 1; } renderTable();
+  }));
+}
+
+function filtered() {
+  const q = $("#f-q").value.trim().toLowerCase();
+  const co = $("#f-country").value, lv = $("#f-level").value, wn = $("#f-winner").value, sc = $("#f-scope").value;
+  const y1 = +$("#f-y1").value, y2 = +$("#f-y2").value;
+  return CASES.filter(c =>
+    (!co || c.country === co) && (!lv || c.level === lv) && (!wn || c.winner === wn) && (!sc || c.scope === sc) &&
+    c.year >= y1 && c.year <= y2 &&
+    (!q || JSON.stringify(c).toLowerCase().includes(q))
+  ).sort((a,b) => {
+    const A = a[sortKey], B = b[sortKey];
+    return (typeof A === "number" ? A - B : String(A).localeCompare(String(B))) * sortDir || a.year - b.year;
+  });
+}
+
+function renderTable() {
+  const rows = filtered();
+  $("#db-count").textContent = `${rows.length} of ${CASES.length} cases shown`;
+  const cell = (t) => `<td class="px-2 py-2"><div class="clamp">${esc(t)}</div></td>`;
+  $("#db-body").innerHTML = rows.map(c => `
+    <tr class="border-t border-stone-200 hover:bg-stone-50">
+      <td class="px-2 py-2"><button class="tog font-bold text-stone-600 hover:text-black" data-id="${c.id}" aria-expanded="false" title="Expand case file">▸</button></td>
+      <td class="px-2 py-2 whitespace-nowrap">${esc(c.country)}</td>
+      <td class="px-2 py-2 tabular-nums">${c.year}</td>
+      <td class="px-2 py-2 min-w-[180px]"><strong>${esc(c.name)}</strong><div class="text-stone-500">${esc(c.cite)}</div>
+        <div class="${vClass(c.verify)} font-semibold mt-1">${esc(c.verify)}</div></td>
+      ${cell(c.court)}${cell(c.subject)}${cell(c.plaintiff)}${cell(c.defendant)}
+      <td class="px-2 py-2 min-w-[220px]"><div class="clamp">${esc(c.question)}</div></td>
+      <td class="px-2 py-2 min-w-[240px]"><div class="clamp">${esc(c.judgment)}</div></td>
+      <td class="px-2 py-2">${badge(c.winner)}</td>
+      ${cell(c.consequence)}${cell(c.appeal)}
+      <td class="px-2 py-2 min-w-[150px]">${links(c.primary)}</td>
+      <td class="px-2 py-2 min-w-[150px]">${links(c.secondary)}</td>
+    </tr>
+    <tr class="hidden bg-stone-50" id="det-${c.id}"><td colspan="${COLS.length}" class="px-4 py-4">${detail(c)}</td></tr>`).join("");
+  document.querySelectorAll(".tog").forEach(b => b.addEventListener("click", () => {
+    const r = document.getElementById("det-" + b.dataset.id); const open = r.classList.toggle("hidden") === false;
+    b.textContent = open ? "▾" : "▸"; b.setAttribute("aria-expanded", open);
+  }));
+}
+
+function detail(c) {
+  const f = (k, v) => `<div><dt class="text-xs uppercase tracking-wide text-stone-500">${k}</dt><dd class="text-sm">${v}</dd></div>`;
+  return `<article class="max-w-5xl" id="case-${c.id}">
+    <h3 class="font-serif text-xl font-bold">${esc(c.name)}</h3>
+    <p class="text-stone-600 text-sm">${esc(c.cite)} · ${esc(c.country)} · <span class="${vClass(c.verify)} font-semibold">${esc(c.verify)}</span></p>
+    <dl class="grid md:grid-cols-2 gap-4 mt-3">
+      ${f("Court and level", esc(c.court) + " — " + esc(c.level))}
+      ${f("Subject / categories", esc(c.subject) + "<br>" + c.cats.map(k => `<span class="badge w-NOF mr-1">${k}</span>`).join("") + ` <span class="text-stone-500">(${c.scope === "direct" ? "direct evolution-education" : "broader creationism-related"})</span>`)}
+      ${f("Plaintiff / initiating party", esc(c.plaintiff))}
+      ${f("Defendant", esc(c.defendant))}
+      ${f("Legal question", esc(c.question))}
+      ${f("Judgment", esc(c.judgment))}
+      ${f("Outcome classification", badge(c.winner) + `<p class="mt-1">${esc(c.why)}</p>`)}
+      ${f("Consequence", esc(c.consequence))}
+      ${f("Appeal / procedural history", esc(c.appeal))}
+      ${f("Sources", "<strong>Primary:</strong><br>" + links(c.primary) + "<br><strong>Secondary:</strong><br>" + links(c.secondary))}
+    </dl></article>`;
+}
+
+/* ======================================================================
+   CATEGORIES
+   ====================================================================== */
+function renderCats(active = "A") {
+  $("#cat-tabs").innerHTML = Object.keys(CATS).map(k =>
+    `<button data-k="${k}" class="cat-btn border border-stone-400 rounded px-3 py-1 text-sm ${k === active ? "tab-active" : "bg-white"}">${k}</button>`).join("");
+  document.querySelectorAll(".cat-btn").forEach(b => b.addEventListener("click", () => renderCats(b.dataset.k)));
+  $("#cat-desc").innerHTML = `<strong>${active}.</strong> ${esc(CATS[active])}`;
+  if (active === "F") {
+    $("#cat-table").innerHTML = `<thead class="bg-stone-100"><tr><th class="px-2 py-2">Year</th><th class="px-2 py-2">Country</th><th class="px-2 py-2">Event</th></tr></thead><tbody>` +
+      NONJUD.map(n => `<tr class="border-t"><td class="px-2 py-2">${n.year}</td><td class="px-2 py-2">${esc(n.country)}</td><td class="px-2 py-2">${esc(n.event)}</td></tr>`).join("") + "</tbody>";
+    return;
+  }
+  const rows = VERIFIED.filter(c => c.cats.includes(active)).sort((a,b) => a.year - b.year);
+  if (!rows.length) {
+    $("#cat-table").innerHTML = `<tbody><tr><td class="px-3 py-4 text-stone-600">No verified case in this category. See <a href="#international" class="underline">section 8</a> for related international proceedings that were examined and excluded.</td></tr></tbody>`;
+    return;
+  }
+  const counts = Object.keys(W).map(k => [k, rows.filter(c => c.winner === W[k]).length]).filter(([,n]) => n);
+  $("#cat-table").innerHTML = `<caption class="text-left text-xs text-stone-500 p-2">${rows.length} cases · ${counts.map(([k,n]) => `${W[k].toLowerCase()}: ${n}`).join(" · ")}</caption>
+    <thead class="bg-stone-100"><tr><th class="px-2 py-2">Year</th><th class="px-2 py-2">Country</th><th class="px-2 py-2">Case</th><th class="px-2 py-2">Court</th><th class="px-2 py-2">Outcome</th></tr></thead><tbody>` +
+    rows.map(c => `<tr class="border-t"><td class="px-2 py-2">${c.year}</td><td class="px-2 py-2">${esc(c.country)}</td>
+      <td class="px-2 py-2"><a href="#database" class="underline jump" data-id="${c.id}">${esc(c.name)}</a></td><td class="px-2 py-2">${esc(c.court)}</td><td class="px-2 py-2">${badge(c.winner)}</td></tr>`).join("") + "</tbody>";
+  document.querySelectorAll(".jump").forEach(a => a.addEventListener("click", (e) => jumpTo(a.dataset.id)));
+}
+
+function jumpTo(id) {
+  const c = CASES.find(x => x.id === id); if (!c) return;
+  $("#f-q").value = c.name; $("#f-country").value = ""; $("#f-level").value = ""; $("#f-winner").value = ""; $("#f-scope").value = "";
+  renderTable();
+  const r = document.getElementById("det-" + id); const b = document.querySelector(`.tog[data-id="${id}"]`);
+  if (r) { r.classList.remove("hidden"); b.textContent = "▾"; }
+}
+
+/* ======================================================================
+   COUNTRIES
+   ====================================================================== */
+function renderCountries() {
+  const all = [...new Set([...Object.keys(COVERAGE), ...CASES.map(c => c.country)])];
+  const byCount = all.map(co => [co, VERIFIED.filter(c => c.country === co)]).sort((a,b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+  $("#country-grid").innerHTML = byCount.map(([co, list]) => {
+    const nj = NONJUD.filter(n => n.country.includes(co)).length;
+    return `<div class="bg-white border border-stone-300 rounded p-4 ${list.length ? "" : "opacity-90"}">
+      <div class="flex justify-between items-baseline gap-2">
+        <h3 class="font-serif font-bold text-lg">${esc(co)}</h3>
+        <span class="text-sm ${list.length ? "font-semibold" : "text-stone-500"}">${list.length} verified case${list.length === 1 ? "" : "s"}</span>
+      </div>
+      <p class="text-xs text-stone-600 mt-1">${esc(COVERAGE[co] || "")}</p>
+      ${list.length ? `<ul class="text-sm mt-2 space-y-1">${list.sort((a,b)=>a.year-b.year).map(c => `<li><span class="tabular-nums text-stone-500">${c.year}</span> <a href="#database" class="underline jump2" data-id="${c.id}">${esc(c.name)}</a> ${badge(c.winner)}</li>`).join("")}</ul>` : ""}
+      ${nj ? `<p class="text-xs text-stone-500 mt-2">${nj} non-judicial event${nj === 1 ? "" : "s"} recorded (section 7).</p>` : ""}
+    </div>`;
+  }).join("");
+  document.querySelectorAll(".jump2").forEach(a => a.addEventListener("click", () => jumpTo(a.dataset.id)));
+}
+
+/* ======================================================================
+   TIMELINE
+   ====================================================================== */
+function renderTimeline() {
+  const showC = $("#tl-cases").checked, showN = $("#tl-nj").checked;
+  const items = [
+    ...(showC ? VERIFIED.map(c => ({ y:c.year, t:"case", c })) : []),
+    ...(showN ? NONJUD.map(n => ({ y:n.year, t:"nj", n })) : [])
+  ].sort((a,b) => a.y - b.y || (a.t === "case" ? -1 : 1));
+  $("#tl-list").innerHTML = items.map(i => i.t === "case" ? `
+    <li class="ml-4 relative">
+      <span class="absolute -left-[23px] top-1.5 w-3 h-3 rounded-full bg-stone-800 border-2 border-white"></span>
+      <div class="text-sm"><span class="font-semibold tabular-nums">${i.y}</span> · ${esc(i.c.country)} · <span class="text-stone-500">${esc(i.c.level)}</span></div>
+      <div><a href="#database" class="font-serif font-semibold underline jump3" data-id="${i.c.id}">${esc(i.c.name)}</a> ${badge(i.c.winner)}</div>
+      <div class="text-sm text-stone-600">${esc(i.c.subject)}</div>
+    </li>` : `
+    <li class="ml-4 relative">
+      <span class="absolute -left-[23px] top-1.5 w-3 h-3 rounded-full bg-white border-2 border-stone-400"></span>
+      <div class="text-sm"><span class="font-semibold tabular-nums">${i.y}</span> · ${esc(i.n.country)} · <span class="italic text-stone-500">non-judicial</span></div>
+      <div class="text-sm text-stone-700">${esc(i.n.event)}</div>
+    </li>`).join("");
+  document.querySelectorAll(".jump3").forEach(a => a.addEventListener("click", () => jumpTo(a.dataset.id)));
+}
+
+/* ======================================================================
+   NON-JUDICIAL, INTERNATIONAL, VERIFY, BIBLIO
+   ====================================================================== */
+function renderOthers() {
+  $("#nj-table").innerHTML = `<thead class="bg-stone-100"><tr><th class="px-2 py-2">Year</th><th class="px-2 py-2">Country / body</th><th class="px-2 py-2">Event</th><th class="px-2 py-2">Why it is not a court case</th><th class="px-2 py-2">Source</th></tr></thead><tbody>` +
+    [...NONJUD].sort((a,b)=>a.year-b.year).map(n => `<tr class="border-t"><td class="px-2 py-2 tabular-nums">${n.year}</td><td class="px-2 py-2">${esc(n.country)}</td><td class="px-2 py-2">${esc(n.event)}</td><td class="px-2 py-2 text-stone-600">${esc(n.why)}</td><td class="px-2 py-2">${links([n.src])}</td></tr>`).join("") + "</tbody>";
+
+  $("#intl-table").innerHTML = `<thead class="bg-stone-100"><tr><th class="px-2 py-2">Case</th><th class="px-2 py-2">Reference</th><th class="px-2 py-2">Issue</th><th class="px-2 py-2">Why excluded</th></tr></thead><tbody>` +
+    INTL.map(i => `<tr class="border-t"><td class="px-2 py-2 font-semibold">${esc(i.name)}</td><td class="px-2 py-2">${esc(i.ref)}</td><td class="px-2 py-2">${esc(i.issue)}</td><td class="px-2 py-2 text-stone-600">${esc(i.why)}</td></tr>`).join("") +
+    `<tr class="border-t"><td colspan="4" class="px-2 py-2 text-xs text-stone-500">Search full text on <a class="underline" href="https://hudoc.echr.coe.int/" target="_blank" rel="noopener">HUDOC</a> to check these references and look for any later applications.</td></tr></tbody>`;
+
+  const openPts = {
+    hendren:"Unreported trial judgment. Obtain the Marion County Superior Court record to confirm the exact holding and that no appeal was taken.",
+    segraves:"Unreported. Obtain the Sacramento Superior Court judgment to confirm the terms of the dissemination order.",
+    hurst:"Confirm the settlement terms from the E.D. Cal. docket (PACER).",
+    moore:"Holding taken from secondary commentary. Read 357 F. Supp. 1037 to confirm the remedy and reasoning.",
+    dale:"Read the full opinion (316 N.W.2d 108) to confirm the reasoning beyond case summaries.",
+    goettingen:"Full judgment text not read (secondary summary only). Confirm the parties, reasoning and whether an appeal went to the OVG Lüneburg.",
+    schreiber:"Outcome of the announced appeal to the St Petersburg City Court not located.",
+    "dawkins-tr":"Order text, exact date and later lifting of the access ban not confirmed.",
+    "india-sc":"Formal case title, writ petition number and respondent should be confirmed from the Supreme Court of India cause list or order.",
+    plimer:"The parallel reported citation (FCR volume and page) for the first-instance judgment was not confirmed. The ALR citation and FCA neutral citations were.",
+    reinoehl:"Check whether an appeal was filed in the Seventh Circuit after August 2024.",
+    icr:"Confirm on the docket that no appeal was pursued."
+  };
+  $("#verify-included").innerHTML = Object.entries(openPts).map(([id, t]) => {
+    const c = CASES.find(x => x.id === id);
+    return `<li><a href="#database" class="underline font-semibold jump4" data-id="${id}">${esc(c.name)}</a> <span class="${vClass(c.verify)}">(${esc(c.verify)})</span>. ${esc(t)}</li>`;
+  }).join("");
+  document.querySelectorAll(".jump4").forEach(a => a.addEventListener("click", () => jumpTo(a.dataset.id)));
+
+  const seen = new Map();
+  CASES.forEach(c => [...c.primary, ...c.secondary].forEach(([l,u]) => { if (u && !seen.has(u)) seen.set(u, l); }));
+  NONJUD.forEach(n => { if (n.src[1] && !seen.has(n.src[1])) seen.set(n.src[1], n.src[0]); });
+  $("#biblio-list").innerHTML = [...seen.entries()].sort((a,b) => a[1].localeCompare(b[1]))
+    .map(([u,l]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener" class="underline">${esc(l)}</a></li>`).join("");
+}
+
+/* ======================================================================
+   INIT
+   ====================================================================== */
+renderStats();
+initFilters();
+renderTable();
+renderCats("A");
+renderCountries();
+renderTimeline();
+$("#tl-cases").addEventListener("change", renderTimeline);
+$("#tl-nj").addEventListener("change", renderTimeline);
+renderOthers();
+</script>
+</body>
+</html>
